@@ -1,15 +1,15 @@
 {
   "id": "io.github.betterstremio.origin",
-  "version": "3.0.19",
+  "version": "3.0.20",
   "type": "native",
   "title": "Origin",
   "appDescription": "Stremio and Nuvio accounts on your LG TV: artwork, trailers, the best stream in one press, subtitles, torrents. Unofficial.",
   "iconUri": "https://betterstremio.github.io/webos/icon.png",
   "sourceUrl": "https://github.com/betterstremio/origin",
   "rootRequired": false,
-  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.19/io.github.betterstremio.origin_3.0.19_arm.ipk",
+  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.0.20/io.github.betterstremio.origin_3.0.20_arm.ipk",
   "ipkHash": {
-    "sha256": "a2d89d997df519642ad0ad68ee2f0e04dcbd9c791ee587da8ff0147187f2f02b"
+    "sha256": "467f86cb91ef1e8b1748548e9022c1f0b85bcee540dc62d436a6495015917f65"
   },
-  "releaseNotes": "LG TVs can now resume MKV files that stopped with \"702 Resume error\".\n\n**Fixed**\n\n- LG webOS: some MKV files failed to resume with \"702 Resume error\" (#81). In these files the index the TV needs to jump to a point in the film is linked only from the end of the file, a layout left by editing tools such as mkvpropedit, and LG's player doesn't find it there. Origin now spots this layout. When a resume fails this way, the film plays from your saved place through the app's own converter, with the picture and sound unchanged. Seeking reloads the film from the new point. Other files, and other platforms, play as before.\n\n**Mac**\n\nThe Mac app stays on 3.0.9 for this release.\n\n**Which file to download**\n\n- LG webOS uses `io.github.betterstremio.origin_3.0.19_arm.ipk` or the Homebrew Channel.\n- Android TV, Google TV and most TV boxes use `io.github.betterstremio.origin_3.0.19_android-arm64.apk`.\n- Fire TV sticks with Fire OS 6 or later and older boxes use `io.github.betterstremio.origin_3.0.19_android-armv7.apk`. The `_android.apk` includes both CPU types.\n- Android phones and tablets use `io.github.betterstremio.origin_3.0.19_android-phone-beta.apk`.\n- Windows uses `io.github.betterstremio.origin_3.0.19_windows_setup.exe` or the portable zip.\n- Samsung TVs (preview) use `io.github.betterstremio.origin_3.0.19_tizen-beta.tpk`.\n\n"
+  "releaseNotes": "Share logs now gets through on more networks.\n\n**Fixed**\n\n- Share logs could fail with \"The log service didn't take the logs\" (#43). When telegra.ph is blocked and paste.rs is busy, there was nowhere left to send them. Origin now tries a third service, bpa.st. It also retries each service when it's busy or the connection drops, waiting as long as the service asks if that fits. If all three fail, the card now says what each one answered.\n- Share logs no longer stalls on a slow name lookup when it retries: it reuses the address it just looked up.\n\n**Mac**\n\nThe Mac app stays on 3.0.9 for this release.\n\n**Which file to download**\n\n- LG webOS uses `io.github.betterstremio.origin_3.0.20_arm.ipk` or the Homebrew Channel.\n- Android TV, Google TV and most TV boxes use `io.github.betterstremio.origin_3.0.20_android-arm64.apk`.\n- Fire TV sticks with Fire OS 6 or later and older boxes use `io.github.betterstremio.origin_3.0.20_android-armv7.apk`. The `_android.apk` includes both CPU types.\n- Android phones and tablets use `io.github.betterstremio.origin_3.0.20_android-phone-beta.apk`.\n- Windows uses `io.github.betterstremio.origin_3.0.20_windows_setup.exe` or the portable zip.\n- Samsung TVs (preview) use `io.github.betterstremio.origin_3.0.20_tizen-beta.tpk`.\n\n"
 }
