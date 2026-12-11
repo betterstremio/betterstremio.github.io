@@ -198,7 +198,7 @@
       <div class="tabpanels">
         <article class="tabpanel" id="tp-shows">
           <div class="shot"><picture><source type="image/avif" srcset="media/v3/shows-640.avif 640w, media/v3/shows-1280.avif 1280w, media/v3/shows-1920.avif 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/shows-640.webp 640w, media/v3/shows-1280.webp 1280w, media/v3/shows-1920.webp 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><img src="media/v3/shows-1280.webp" width="1920" height="1080" alt="The Shows tab: a billboard, then rows such as Watch again and Binge-worthy." loading="lazy" decoding="async"></picture></div>
-          <div class="cap"><h3>Shows tab</h3><p>A billboard, then rows picked for you, such as Watch again and Binge-worthy.</p></div>
+          <div class="cap"><h3>Shows tab</h3><p>Find shows picked for you, and resume from where you left off. When you finish an episode, the next one appears in Continue Watching.</p></div>
         </article>
         <article class="tabpanel" id="tp-movies">
           <div class="shot"><picture><source type="image/avif" srcset="media/v3/movies-640.avif 640w, media/v3/movies-1280.avif 1280w, media/v3/movies-1920.avif 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/movies-640.webp 640w, media/v3/movies-1280.webp 1280w, media/v3/movies-1920.webp 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><img src="media/v3/movies-1280.webp" width="1920" height="1080" alt="The Movies tab: a billboard, then rows of films." loading="lazy" decoding="async"></picture></div>
@@ -219,7 +219,14 @@
               <img src="media/v31/live-1440.webp" width="1440" height="810" alt="The Origin 3.1.0 Live TV tab with rows of demo channels." loading="lazy" decoding="async">
             </picture>
           </div>
-          <div class="cap"><h3>Live TV</h3><p>Browse channel rows by add-on or save favourites. Open a channel to see what’s on now and next when a schedule is available.</p></div>
+          <div class="cap"><h3>Live TV</h3><p>Browse channel rows by add-on. Save channels to find them again in Favourites.</p></div>
+          <figure class="shot live-guide" aria-labelledby="live-guide-h">
+            <picture>
+              <source type="image/webp" srcset="media/v31/guide-640.webp 640w, media/v31/guide-960.webp 960w" sizes="(min-width: 1024px) 65vw, 92vw">
+              <img src="media/v31/guide-960.webp" width="960" height="318" alt="Field Notes opened from Live TV, showing Into the Estuary on now and Wild Coast up next." loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <div class="cap live-guide__copy"><h3 id="live-guide-h">Now and next</h3><p>Open a channel from Live TV to view its schedule. Here, <em>Into the Estuary</em> is on now and <em>Wild Coast</em> is up next.</p></div>
         </article>
       </div>
     </div>
@@ -238,20 +245,6 @@
           <figcaption><h3>Cast and reviews</h3><p>Open a title to see its synopsis, cast and reviews. Open Similar after a film to find its sequels and prequels first, then suggestions shaped by language and watch history.</p></figcaption>
         </figure>
       </div>
-      <div class="channel-feature">
-        <figure>
-          <picture>
-            <source type="image/webp" srcset="media/v31/guide-720.webp 720w, media/v31/guide-1440.webp 1440w" sizes="(min-width: 900px) 62vw, 92vw">
-            <img src="media/v31/guide-1440.webp" width="1440" height="810" alt="Live channel detail in Origin 3.1.0, with its current and upcoming programmes." loading="lazy" decoding="async">
-          </picture>
-          <figcaption>Channel detail with a demo programme schedule.</figcaption>
-        </figure>
-        <div class="feature-notes">
-          <div><h3>What’s on now and next</h3><p>The channel’s page shows the current programme and the one that follows. Favourite channels get their own row.</p></div>
-          <div><h3>Continue Watching</h3><p>Resume from your saved position. If you finished an episode, the next one appears under Up next. A series still airing stays in progress when you catch up.</p></div>
-          <div><h3>Browse around what you like</h3><p>Find sequels and prequels first under Similar, followed by suggestions shaped by language and watch history. Add-ons can supply their own poster art.</p></div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -259,35 +252,33 @@
     <div class="wrap">
       <div class="head">
         <h2 id="accounts-h">Your accounts and profiles</h2>
-        <p>Sign in with Stremio or Nuvio and use your own add-ons. Switch accounts under Settings → Account. Stremio accounts now support up to six profiles on one device, with separate libraries, watch progress, Continue Watching rows and optional PINs.</p>
+        <p>Sign in with Stremio or Nuvio and use your own add-ons. With either account, Origin lets you create profiles with their own library, watch progress and Continue Watching row. You can protect a profile with a PIN.</p>
       </div>
       <div class="duo">
         <figure>
-          <div class="shot"><picture><source type="image/avif" srcset="media/v3/profiles-640.avif 640w, media/v3/profiles-1280.avif 1280w, media/v3/profiles-1920.avif 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/profiles-640.webp 640w, media/v3/profiles-1280.webp 1280w, media/v3/profiles-1920.webp 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><img src="media/v3/profiles-1280.webp" width="1920" height="1080" alt="The profile picker with Nuvio profiles." loading="lazy" decoding="async"></picture></div>
-          <figcaption><h3>Nuvio profiles with PIN locks</h3><p>Add a profile from the picker, up to Nuvio’s limit of 6.</p></figcaption>
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/profiles-640.avif 640w, media/v3/profiles-1280.avif 1280w, media/v3/profiles-1920.avif 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/profiles-640.webp 640w, media/v3/profiles-1280.webp 1280w, media/v3/profiles-1920.webp 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><img src="media/v3/profiles-1280.webp" width="1920" height="1080" alt="The Origin profile picker with Alex, Sam, a PIN-protected Kids profile and an Add profile button." loading="lazy" decoding="async"></picture></div>
+          <figcaption><h3>Choose who’s watching</h3><p>Pick or add a profile from the same screen.</p></figcaption>
         </figure>
         <figure>
           <div class="shot"><picture><source type="image/avif" srcset="media/v3/profile-menu-640.avif 640w, media/v3/profile-menu-1280.avif 1280w, media/v3/profile-menu-1920.avif 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/profile-menu-640.webp 640w, media/v3/profile-menu-1280.webp 1280w, media/v3/profile-menu-1920.webp 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><img src="media/v3/profile-menu-1280.webp" width="1920" height="1080" alt="The profile menu open from the picture in the top bar." loading="lazy" decoding="async"></picture></div>
-          <figcaption><h3>Profile menu in the top bar</h3><p>Choose your picture in the top bar to change profile.</p></figcaption>
+          <figcaption><h3>Profile menu in the top bar</h3><p>Choose your picture in the top bar to change profiles. To change accounts, go to Settings → Account.</p></figcaption>
         </figure>
       </div>
-      <div class="device-story">
-        <figure class="device-story__profiles">
-          <picture>
-            <source type="image/webp" srcset="media/v31/profiles-720.webp 720w, media/v31/profiles-1440.webp 1440w" sizes="(min-width: 900px) 54vw, 92vw">
-            <img src="media/v31/profiles-1440.webp" width="1440" height="810" alt="The Stremio profile picker in Origin with three demo profiles and an Add profile button." loading="lazy" decoding="async">
-          </picture>
-          <figcaption>Local Stremio profiles on the Mac app.</figcaption>
-        </figure>
-        <figure class="device-story__mobile">
-          <img src="media/v31/phone.webp" width="640" height="615" alt="Origin’s phone layout with the new source sheet open over a title." loading="lazy" decoding="async">
-          <figcaption>Phone layout with demo streams.</figcaption>
-        </figure>
-        <div class="device-story__copy">
-          <h3>Pick a stream on your phone</h3>
-          <p>Android’s beta has redesigned title pages, a draggable source sheet and clear actions to retry or choose another stream. Source rows show resolution, audio, size and availability when the add-on provides them.</p>
-        </div>
+    </div>
+  </section>
+
+  <section class="section" id="android" aria-labelledby="android-h">
+    <div class="wrap android-feature">
+      <div class="android-feature__copy">
+        <h2 id="android-h">Find a stream on Android</h2>
+        <p>Open Streams on a title to compare sources. Drag the sheet to expand it. It groups sources by add-on and can show resolution, audio and file size.</p>
+        <p>If playback fails, you can retry it or choose another stream.</p>
+        <a class="quiet" href="#download-more">Get the Android beta</a>
       </div>
+      <figure class="android-feature__shot">
+        <img src="media/v31/phone.webp" width="720" height="1600" alt="Origin on Android with the stream sheet open, highlighting the recommended source above the 1080p and 720p options." loading="lazy" decoding="async">
+        <figcaption>Origin on a Pixel 7 emulator with demo streams.</figcaption>
+      </figure>
     </div>
   </section>
 

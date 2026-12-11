@@ -196,23 +196,20 @@ fieldset.picker { display: none; border: 0; margin: 0; padding: 0; min-width: 0;
 .panel__actions .btn { margin-top: 0; }
 
 /* New release information and additional screenshots. */
-.channel-feature, .device-story { display: grid; gap: clamp(20px, 3.2vw, 48px); }
-.channel-feature figure, .device-story figure { min-width: 0; }
-.channel-feature img, .device-story img, .subtitles-shot img { width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 8px; }
-.channel-feature figcaption, .device-story figcaption, .subtitles-shot figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; }
-.feature-notes { align-self: stretch; display: grid; }
-.feature-notes > div { padding: 16px 0; border-top: 1px solid var(--line-strong); }
-.feature-notes p, .device-story__copy p, .feature-lines p { margin-top: 6px; color: var(--muted); font-size: 15px; }
-.device-story__profiles { align-self: center; }
-.device-story__mobile { width: min(100%, 300px); }
-.device-story__copy { align-self: center; max-width: 27rem; }
-@media (min-width: 900px) {
-  .channel-feature { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
-  .device-story { grid-template-columns: minmax(0, 2.45fr) minmax(0, 1.02fr) minmax(0, 1fr); align-items: center; }
+.subtitles-shot img { width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 8px; }
+.android-feature__shot figcaption, .subtitles-shot figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; }
+@media (min-width: 1024px) {
+  .live-guide, .live-guide__copy { margin-top: 12px; }
 }
-@media (max-width: 899px) {
-  .device-story__copy { grid-row: 2; }
+.android-feature { display: grid; align-items: center; gap: clamp(24px, 5vw, 78px); max-width: 920px; }
+.android-feature__copy p { color: var(--muted); margin-top: 14px; }
+.android-feature__copy .quiet { margin-top: 10px; }
+.android-feature__shot { width: min(100%, 300px); justify-self: center; }
+.android-feature__shot img { width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 18px; }
+@media (min-width: 720px) {
+  .android-feature { grid-template-columns: minmax(0, 1fr) minmax(240px, 310px); }
 }
+.feature-lines p { margin-top: 6px; color: var(--muted); font-size: 15px; }
 .feature-lines { display: grid; }
 .feature-lines article { border-top: 1px solid var(--line-strong); padding: 20px 0; }
 @media (min-width: 760px) {
@@ -419,5 +416,4 @@ fieldset.picker { display: none; border: 0; margin: 0; padding: 0; min-width: 0;
 
 /* Supplemental release content follows the existing tour and account screenshots. */
 #speed .feature-lines { margin-top: 24px; }
-#details .channel-feature, #accounts .device-story { margin-top: clamp(32px, 5vw, 64px); }
 .release-history li a, .asset-state { font: 500 13px/1.5 ui-monospace, Consolas, monospace; }
