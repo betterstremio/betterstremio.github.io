@@ -4,15 +4,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Origin 3.1 — Your library, live TV and playback</title>
-<meta name="description" content="Origin is a free native player for Stremio and Nuvio accounts. Browse live channels, organise collections and tune playback on TV, Android, Windows or Mac.">
+<title>Origin — A fast, native streaming app</title>
+<meta name="description" content="Origin is a free, open-source native player for Stremio and Nuvio. Watch live channels, organise collections and tune playback on TV, Android, Windows or Mac.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Origin 3.1 — Your library, live TV and playback">
-<meta property="og:description" content="Browse live channels, organise collections and tune playback for your Stremio or Nuvio library.">
+<meta property="og:title" content="Origin — A fast, native streaming app">
+<meta property="og:description" content="A free, open-source native app, written in C, for your own Stremio and Nuvio accounts and addons.">
 <meta property="og:image" content="https://betterstremio.github.io/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png" type="image/png">
-<meta name="theme-color" content="#131321">
+<meta name="theme-color" content="#121214">
 <link rel="canonical" href="https://betterstremio.github.io/">
 <link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
@@ -24,10 +24,11 @@
   <div class="nav__bar">
     <a class="nav__logo" href="#top" aria-label="Origin, top of the page"><img class="wm" src="assets/wordmark.svg" width="2586" height="1002" alt=""></a>
     <nav class="nav__links" id="nav-links" aria-label="Main">
-      <a href="#new">What’s new</a>
-      <a href="#tour">See the app</a>
       <a href="#speed">Performance</a>
-      <a href="#upgrade">Install and update</a>
+      <a href="#new">What’s new</a>
+      <a href="#tour">Tour</a>
+      <a href="#accounts">Accounts</a>
+      <a href="#upgrade">Upgrade</a>
     </nav>
     <a class="btn btn--primary nav__cta" href="#pick">Get Origin</a>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
@@ -41,23 +42,24 @@
   <section class="hero wrap" id="top" aria-labelledby="hero-h">
     <div class="hero__opening">
       <div class="hero__intro">
-        <p class="hero__release">Origin 3.1.0</p>
-        <h1 id="hero-h">Your library.<br>Live TV, too.</h1>
-        <p class="hero__lead">Origin is a native player for your Stremio or Nuvio account. Browse live channels, pick up a series where you left off and organise titles in your own collections.</p>
-        <div class="hero__actions"><a class="btn btn--primary" href="#pick">Choose your device</a><a class="quiet" href="#new">See what changed</a></div>
-        <p class="hero__license">Free and open source · GPL-3.0</p>
+        <h1 id="hero-h">Origin</h1>
+        <p class="hero__lead">A native streaming app for your TV, phone, Windows PC and Mac. Use your Stremio or Nuvio account to watch live channels and organise your own library.</p>
+        <p class="hero__release">Version <strong>3.1.0</strong> · <a href="#new">What’s new</a> · Free · Open source · <span class="license">GPL-3.0</span></p>
       </div>
       <figure class="film">
         <div class="film__stock">
-          <div class="film__label"><span>Origin for Mac</span><span>Live TV</span></div>
+          <div class="film__edge" aria-hidden="true"></div>
           <div class="film__image">
             <picture>
-              <source type="image/webp" srcset="media/v31/live-720.webp 720w, media/v31/live-1440.webp 1440w" sizes="(min-width: 1000px) 57vw, 92vw">
-              <img src="media/v31/live-1440.webp" width="1440" height="810" alt="The Origin 3.1.0 Live TV tab showing channel rows from a demo add-on." fetchpriority="high">
+              <source type="image/avif" srcset="media/v3/home-640.avif 640w, media/v3/home-1280.avif 1280w, media/v3/home-1920.avif 1920w" sizes="(min-width: 1440px) 740px, (min-width: 900px) 53vw, 90vw">
+              <source type="image/webp" srcset="media/v3/home-640.webp 640w, media/v3/home-1280.webp 1280w, media/v3/home-1920.webp 1920w" sizes="(min-width: 1440px) 740px, (min-width: 900px) 53vw, 90vw">
+              <img src="media/v3/home-1280.webp" width="1920" height="1080" alt="The Origin Home screen with a billboard and rows of posters." fetchpriority="high">
             </picture>
+            <span class="film__leader" aria-hidden="true"></span>
           </div>
+          <div class="film__edge" aria-hidden="true"></div>
         </div>
-        <figcaption>Origin 3.1.0 with a demo channel catalogue.</figcaption>
+        <figcaption>Origin’s cinematic Home with a billboard and rows from your add-ons.</figcaption>
       </figure>
     </div>
 
@@ -161,11 +163,80 @@
     </div>
   </section>
 
-  <section class="section" id="tour" aria-labelledby="tour-h">
+  <section class="section" id="speed" aria-labelledby="speed-h">
     <div class="wrap">
       <div class="head head--row">
-        <h2 id="tour-h">See what’s on. Find what’s next.</h2>
-        <p>The Live TV tab groups channels by add-on. Save favourites and open a channel’s guide to see the current programme and what follows when the add-on supplies a schedule.</p>
+        <h2 id="speed-h">A fast app that uses less memory</h2>
+        <p>Origin draws its interface directly in C. Posters stay compressed in memory, and TV catalogue rows load as you approach them.</p>
+      </div>
+      <ul class="stats">
+        <li><strong><span class="visually-hidden">150 MB</span><span aria-hidden="true" data-count-from="300">150 MB</span></strong><span>Peak memory in the 3.0.0 poster test on an LG C1, down from about 300 MB in that comparison.</span></li>
+        <li><strong>6.0 MB</strong><span>LG webOS download in 3.1.0</span></li>
+      </ul>
+      <div class="feature-lines">
+        <article><h3>Home uses less memory</h3><p>Cinematic Home preloads fewer backdrops. On TVs with up to 2 GB of RAM it loads fewer logos and decodes at most two images at once.</p></article>
+        <article><h3>Playback starts with less waiting</h3><p>Origin skips the separate request for stream size at startup and can start as soon as a suitable stream arrives. TV previews start off by default below 1,200 MB of RAM.</p></article>
+        <article><h3>More room for demanding video</h3><p>Automatic selection leaves more headroom for bursts in a stream’s bitrate. On LG webOS, heavy remuxes can read ahead and some MKV files that previously failed to resume can continue at the saved point.</p></article>
+      </div>
+      <p class="runs"><span class="visually-hidden">Runs on: </span>LG webOS<i></i>Android TV<i></i>Google TV<i></i>Fire TV<i></i>Android phones<i></i>Windows<i></i>Mac (beta)<i></i>Samsung TV (preview)</p>
+    </div>
+  </section>
+
+  <section class="section band" id="tour" aria-labelledby="tour-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="tour-h">The tabs in the app</h2>
+        <p>Home, Shows, Movies, Anime, Catalogue and My List. On TV and desktop, the Live TV tab appears when a compatible add-on offers a channel catalogue. For You in Shows and Movies uses your watch history and needs a free TMDB key.</p>
+      </div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Tabs in the app">
+        <button type="button" role="tab" id="tab-shows" aria-controls="tp-shows" aria-selected="true"><span>Shows</span></button>
+        <button type="button" role="tab" id="tab-movies" aria-controls="tp-movies" aria-selected="false" tabindex="-1"><span>Movies</span></button>
+        <button type="button" role="tab" id="tab-anime" aria-controls="tp-anime" aria-selected="false" tabindex="-1"><span>Anime</span></button>
+        <button type="button" role="tab" id="tab-catalogue" aria-controls="tp-catalogue" aria-selected="false" tabindex="-1"><span>Catalogue</span></button>
+        <button type="button" role="tab" id="tab-live" aria-controls="tp-live" aria-selected="false" tabindex="-1"><span>Live TV</span></button>
+      </div>
+      <div class="tabpanels">
+        <article class="tabpanel" id="tp-shows">
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/shows-640.avif 640w, media/v3/shows-1280.avif 1280w, media/v3/shows-1920.avif 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/shows-640.webp 640w, media/v3/shows-1280.webp 1280w, media/v3/shows-1920.webp 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><img src="media/v3/shows-1280.webp" width="1920" height="1080" alt="The Shows tab: a billboard, then rows such as Watch again and Binge-worthy." loading="lazy" decoding="async"></picture></div>
+          <div class="cap"><h3>Shows tab</h3><p>A billboard, then rows picked for you, such as Watch again and Binge-worthy.</p></div>
+        </article>
+        <article class="tabpanel" id="tp-movies">
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/movies-640.avif 640w, media/v3/movies-1280.avif 1280w, media/v3/movies-1920.avif 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/movies-640.webp 640w, media/v3/movies-1280.webp 1280w, media/v3/movies-1920.webp 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><img src="media/v3/movies-1280.webp" width="1920" height="1080" alt="The Movies tab: a billboard, then rows of films." loading="lazy" decoding="async"></picture></div>
+          <div class="cap"><h3>Movies tab</h3><p>The same layout for films. Without For You you get Cinemeta’s rows.</p></div>
+        </article>
+        <article class="tabpanel" id="tp-anime">
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/anime-640.avif 640w, media/v3/anime-1280.avif 1280w, media/v3/anime-1920.avif 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/anime-640.webp 640w, media/v3/anime-1280.webp 1280w, media/v3/anime-1920.webp 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><img src="media/v3/anime-1280.webp" width="1920" height="1080" alt="The Anime tab: rows of anime titles." loading="lazy" decoding="async"></picture></div>
+          <div class="cap"><h3>Anime tab</h3><p>Off until you turn it on in Settings, Appearance. Its rows come from AniList.</p></div>
+        </article>
+        <article class="tabpanel" id="tp-catalogue">
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/catalogue-640.avif 640w, media/v3/catalogue-1280.avif 1280w, media/v3/catalogue-1920.avif 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/catalogue-640.webp 640w, media/v3/catalogue-1280.webp 1280w, media/v3/catalogue-1920.webp 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><img src="media/v3/catalogue-1280.webp" width="1920" height="1080" alt="The Catalogue tab: your collections and the catalogues your addons offer." loading="lazy" decoding="async"></picture></div>
+          <div class="cap"><h3>Catalogue tab</h3><p>Browse your add-ons’ catalogues. Save films, series and anime to named collections from a title card.</p></div>
+        </article>
+        <article class="tabpanel" id="tp-live">
+          <div class="shot">
+            <picture>
+              <source type="image/webp" srcset="media/v31/live-720.webp 720w, media/v31/live-1440.webp 1440w" sizes="(min-width: 1024px) 65vw, 92vw">
+              <img src="media/v31/live-1440.webp" width="1440" height="810" alt="The Origin 3.1.0 Live TV tab with rows of demo channels." loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="cap"><h3>Live TV</h3><p>Browse channel rows by add-on or save favourites. Open a channel to see what’s on now and next when a schedule is available.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="details" aria-labelledby="details-h">
+    <div class="wrap">
+      <div class="head"><h2 id="details-h">Preview cards and details</h2></div>
+      <div class="pair">
+        <figure class="pair__a">
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/card-640.avif 640w, media/v3/card-1280.avif 1280w, media/v3/card-1920.avif 1920w" sizes="(min-width:1024px) 737px, calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/card-640.webp 640w, media/v3/card-1280.webp 1280w, media/v3/card-1920.webp 1920w" sizes="(min-width:1024px) 737px, calc(100vw - 48px)"><img src="media/v3/card-1280.webp" width="1920" height="1080" alt="A title card opened wide in a row, with its preview playing." loading="lazy" decoding="async"></picture></div>
+          <figcaption><h3>Preview cards</h3><p>Pause on a card to open its wider preview. You can turn previews off, and smaller TVs start with them off by default.</p></figcaption>
+        </figure>
+        <figure class="pair__b">
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/details-640.avif 640w, media/v3/details-1280.avif 1280w, media/v3/details-1920.avif 1920w" sizes="(min-width:1024px) 737px, calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/details-640.webp 640w, media/v3/details-1280.webp 1280w, media/v3/details-1920.webp 1920w" sizes="(min-width:1024px) 737px, calc(100vw - 48px)"><img src="media/v3/details-1280.webp" width="1920" height="1080" alt="A title’s details page with its cast and reviews." loading="lazy" decoding="async"></picture></div>
+          <figcaption><h3>Cast and reviews</h3><p>Open a title to see its synopsis, cast and reviews. Open Similar after a film to find its sequels and prequels first, then suggestions shaped by language and watch history.</p></figcaption>
+        </figure>
       </div>
       <div class="channel-feature">
         <figure>
@@ -176,7 +247,7 @@
           <figcaption>Channel detail with a demo programme schedule.</figcaption>
         </figure>
         <div class="feature-notes">
-          <div><h3>Keep your own collections</h3><p>Create a collection from a title card, then add films, series or anime. Your collections stay on the device and appear in Catalogue.</p></div>
+          <div><h3>What’s on now and next</h3><p>The channel’s page shows the current programme and the one that follows. Favourite channels get their own row.</p></div>
           <div><h3>Continue Watching</h3><p>Resume from your saved position. If you finished an episode, the next one appears under Up next. A series still airing stays in progress when you catch up.</p></div>
           <div><h3>Browse around what you like</h3><p>Find sequels and prequels first under Similar, followed by suggestions shaped by language and watch history. Add-ons can supply their own poster art.</p></div>
         </div>
@@ -186,9 +257,19 @@
 
   <section class="section band" id="accounts" aria-labelledby="accounts-h">
     <div class="wrap">
-      <div class="head head--row">
-        <h2 id="accounts-h">A shared screen. A profile for each person.</h2>
-        <p>Use your own Stremio or Nuvio account and add-ons. Stremio accounts can now keep up to six profiles on one device, with separate watch progress, libraries, Continue Watching rows and optional PINs.</p>
+      <div class="head">
+        <h2 id="accounts-h">Your accounts and profiles</h2>
+        <p>Sign in with Stremio or Nuvio and use your own add-ons. Switch accounts under Settings → Account. Stremio accounts now support up to six profiles on one device, with separate libraries, watch progress, Continue Watching rows and optional PINs.</p>
+      </div>
+      <div class="duo">
+        <figure>
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/profiles-640.avif 640w, media/v3/profiles-1280.avif 1280w, media/v3/profiles-1920.avif 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/profiles-640.webp 640w, media/v3/profiles-1280.webp 1280w, media/v3/profiles-1920.webp 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><img src="media/v3/profiles-1280.webp" width="1920" height="1080" alt="The profile picker with Nuvio profiles." loading="lazy" decoding="async"></picture></div>
+          <figcaption><h3>Nuvio profiles with PIN locks</h3><p>Add a profile from the picker, up to Nuvio’s limit of 6.</p></figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/profile-menu-640.avif 640w, media/v3/profile-menu-1280.avif 1280w, media/v3/profile-menu-1920.avif 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/profile-menu-640.webp 640w, media/v3/profile-menu-1280.webp 1280w, media/v3/profile-menu-1920.webp 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><img src="media/v3/profile-menu-1280.webp" width="1920" height="1080" alt="The profile menu open from the picture in the top bar." loading="lazy" decoding="async"></picture></div>
+          <figcaption><h3>Profile menu in the top bar</h3><p>Choose your picture in the top bar to change profile.</p></figcaption>
+        </figure>
       </div>
       <div class="device-story">
         <figure class="device-story__profiles">
@@ -210,25 +291,11 @@
     </div>
   </section>
 
-  <section class="section" id="speed" aria-labelledby="speed-h">
-    <div class="wrap">
-      <div class="head head--row">
-        <h2 id="speed-h">Less background work on smaller TVs.</h2>
-        <p>Origin draws its interface directly in C. Posters stay compressed in memory, and TV catalogue rows load as you approach them.</p>
-      </div>
-      <div class="feature-lines">
-        <article><h3>Home uses less memory</h3><p>Cinematic Home preloads fewer backdrops. On TVs with up to 2 GB of RAM it loads fewer logos and decodes at most two images at once.</p></article>
-        <article><h3>Playback starts with less waiting</h3><p>Origin skips the separate request for stream size at startup and can start as soon as a suitable stream arrives. TV previews start off by default below 1,200 MB of RAM.</p></article>
-        <article><h3>More room for demanding video</h3><p>Automatic selection leaves more headroom for bursts in a stream’s bitrate. On LG webOS, heavy remuxes can read ahead and some MKV files that previously failed to resume can continue at the saved point.</p></article>
-      </div>
-    </div>
-  </section>
-
   <section class="section band release" id="new" aria-labelledby="new-h">
     <div class="wrap">
       <div class="head head--row">
-        <h2 id="new-h">Make playback work your way.</h2>
-        <p>From autoplay and subtitles to the controls you use across devices.</p>
+        <h2 id="new-h">What’s new in playback</h2>
+        <p>New choices for streams, subtitles and controls, with the full release history below.</p>
       </div>
       <div class="feature-lines">
         <article><h3>Choose how autoplay picks</h3><p>Let Origin choose by audio language, resolution and source quality, or start with your first add-on. When a stream chosen automatically fails before the picture starts, Origin can try the next one. When the same release has the next episode, Origin tries to keep it.</p></article>
@@ -253,6 +320,32 @@
           <li><a href="https://github.com/betterstremio/origin/releases/tag/v3.0.16">3.0.16</a><span>Resume at the saved point, Up next in Continue Watching, subtitle position and encoding controls.</span></li>
           <li><a href="https://github.com/betterstremio/origin/releases/tag/v3.0.15">3.0.15</a><span>Less background work on smaller TVs, first-add-on playback and original poster art.</span></li>
         </ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="video" aria-labelledby="video-h">
+    <div class="wrap video-grid">
+      <div class="head">
+        <h2 id="video-h">The 2.0.0 launch video</h2>
+        <p>This video is from version 2.0.0, when the app was called Better Stremio. It runs 78 seconds.</p>
+      </div>
+      <div class="shot shot--video"><video controls preload="none" poster="media/brag-poster.webp" width="1280" height="720" aria-label="Launch video for version 2.0.0, 78 seconds"><source src="media/brag.mp4" type="video/mp4"><track kind="captions" src="media/brag.en.vtt" srclang="en" label="English"></video></div>
+      <details class="video-transcript">
+        <summary>Read the video transcript</summary>
+        <div>
+          <p><strong>0:00</strong> Upbeat music plays. A couple sits on a couch. A TV loading spinner freezes and a skeleton holds the remote.</p>
+          <p>“You finally convinced your girlfriend to try Stremio. Or your boyfriend. We don’t judge. They pressed the down button once. And the TV took a moment to reflect on its life. Two minutes later, they’re back on Netflix. And honestly? Fair.”</p>
+          <p><strong>0:13</strong> A counter reads 169,000. Boxes show JavaScript inside a browser inside a TV. A Better Stremio title replaces them.</p>
+          <p>“Because on our TV, Stremio and Nuvio feel laggy. Nuvio’s TV app is 169,000 lines of JavaScript, inside a web browser, inside your television. Better Stremio has no browser. 25,000 lines of C, talking straight to the graphics chip. It’s built on Stremio Origin. And then we took some very heavy inspiration from everything your partner likes about Netflix.”</p>
+          <p><strong>0:33</strong> The app plays a preview in the Home billboard, opens a poster into a wide preview, then shows the Top 10 and Because You Watched rows.</p>
+          <p>“A giant billboard, with the movie already playing. Rest on a card, it opens wide and plays the actual film, past the boring credits. Top 10, with the big numbers, because humans love a leaderboard. Because You Watched, worked out on your own TV, not in somebody’s cloud.”</p>
+          <p><strong>0:48</strong> Feature names flash on screen and the app switches accent colours.</p>
+          <p>“One press picks the best stream. Skip intro. Skip recap. Subtitles that actually sync. Dolby Vision. And [bleep] DTS, converted right on the TV. 20 accent colours, for the person who needs the app to match the couch.”</p>
+          <p><strong>1:00</strong> Platform names fill the screen in turn. The couple sits together again.</p>
+          <p>“LG TVs. Android TV. Google TV. Fire TV. Phones. Free and open source. Nuvio, we borrowed your P2P engine. Thank you. We love you. Still laggy. Better Stremio. Bring your own addons. Keep your relationship.”</p>
+          <p><strong>1:14</strong> The end card shows betterstremio.github.io. It says the app is free and open source, built on Stremio Origin, and uses your own Stremio account and addons. It credits the demo profile and identifies the film scenes, sketches and voice as AI-generated. The music fades out.</p>
+        </div>
       </details>
     </div>
   </section>
@@ -356,7 +449,7 @@
         <p>LG, Samsung, Android, Apple and Mac names and logos are trademarks of their owners.</p>
         <p>Onest typeface, SIL Open Font License 1.1.</p>
       </div>
-      <div class="legal__links"><h3>Project</h3><ul><li><a href="https://github.com/betterstremio/origin">Source</a></li><li><a href="https://github.com/betterstremio/origin/issues">Issues</a></li><li><a href="https://ko-fi.com/blueee123">Support</a></li><li><a href="media/brag.mp4">2.0 launch video</a></li></ul></div>
+      <div class="legal__links"><h3>Project</h3><ul><li><a href="https://github.com/betterstremio/origin">Source</a></li><li><a href="https://github.com/betterstremio/origin/issues">Issues</a></li><li><a href="https://ko-fi.com/blueee123">Support</a></li></ul></div>
     </div>
     <p class="copy">© 2026 Origin, GPL-3.0</p>
   </div>
