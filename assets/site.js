@@ -100,103 +100,7 @@
       .catch(() => { /* Keep the link to the release when the live inventory is unavailable. */ });
   }
 
-  const tabList = document.querySelector('.tabs');
-  const tabs = [...tabList.querySelectorAll('[role=tab]')];
-  const tabPanels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
-  const tour = document.querySelector('.tabpanels');
-  const pill = document.createElement('span');
-  pill.className = 'tabs__pill';
-  pill.setAttribute('aria-hidden', 'true');
-  tabList.prepend(pill);
-
-  let selected = 0;
-  let displayed = 0;
-  let request = 0;
-  let tourTransition = Promise.resolve();
-
-  function placePill(jump) {
-    const list = tabList.getBoundingClientRect();
-    const tab = tabs[selected].getBoundingClientRect();
-    if (jump) pill.classList.add('is-jump');
-    const insets = [tab.top - list.top, list.right - tab.right, list.bottom - tab.bottom, tab.left - list.left];
-    pill.style.clipPath = 'inset(' + insets.map(value => value + 'px').join(' ') + ' round 999px)';
-    if (jump) {
-      pill.getBoundingClientRect();
-      pill.classList.remove('is-jump');
-    }
-  }
-
-  async function selectTab(index, focus) {
-    if (focus) tabs[index].focus({ preventScroll: true });
-    if (index === selected) return;
-
-    selected = index;
-    const currentRequest = ++request;
-    tabs.forEach((tab, position) => {
-      tab.setAttribute('aria-selected', String(position === index));
-      tab.tabIndex = position === index ? 0 : -1;
-    });
-    placePill(false);
-    if (index === displayed) {
-      tour.removeAttribute('aria-busy');
-      return;
-    }
-
-    const incoming = tabPanels[index];
-    const image = incoming.querySelector('img');
-    tour.setAttribute('aria-busy', 'true');
-    // Load on demand while the old screenshot remains visible.
-    image.loading = 'eager';
-    if (image.decode) await image.decode().catch(() => {});
-    // Keep the painted blend intact, then apply only the latest waiting selection.
-    await tourTransition;
-    if (request !== currentRequest) return;
-    tour.removeAttribute('aria-busy');
-
-    const outgoing = tabPanels[displayed];
-    const direction = Math.sign(index - displayed);
-    displayed = index;
-    incoming.hidden = false;
-
-    if (!incoming.animate) {
-      outgoing.hidden = true;
-      return;
-    }
-
-    outgoing.inert = true;
-    outgoing.setAttribute('aria-hidden', 'true');
-    incoming.classList.add('is-incoming');
-    const calm = reduced.matches;
-    const timing = { duration: calm ? 150 : 300, easing: calm ? 'linear' : easeOut, fill: 'backwards' };
-    const fade = incoming.animate([{ opacity: 0 }, { opacity: 1 }], timing);
-    if (!calm) incoming.querySelector('.shot').animate(
-      [{ transform: 'translateX(' + direction * 12 + 'px)' }, { transform: 'none' }], timing
-    );
-    tourTransition = fade.finished.then(() => {
-      outgoing.hidden = true;
-      outgoing.inert = false;
-      outgoing.removeAttribute('aria-hidden');
-      incoming.classList.remove('is-incoming');
-    });
-  }
-
-  tabs.forEach((tab, index) => {
-    const panel = tabPanels[index];
-    panel.setAttribute('role', 'tabpanel');
-    panel.setAttribute('aria-labelledby', tab.id);
-    panel.tabIndex = 0;
-    panel.hidden = index !== 0;
-    tab.addEventListener('click', () => selectTab(index, false));
-    tab.addEventListener('keydown', event => {
-      const next = { ArrowRight: index + 1, ArrowLeft: index - 1, Home: 0, End: tabs.length - 1 }[event.key];
-      if (next === undefined) return;
-      event.preventDefault();
-      selectTab((next + tabs.length) % tabs.length, true);
-    });
-  });
-
   root.classList.add('js-ready');
-  placePill(true);
 
   const menuLinks = [...links.querySelectorAll('a')];
   const mark = document.createElement('span');
@@ -241,32 +145,6 @@
   }, { passive: true });
   updatePosition();
 
-  const speed = document.querySelector('[data-count-from]');
-  let countFrame;
-  function countDown() {
-    const from = +speed.dataset.countFrom;
-    const to = 150;
-    let start;
-    const tick = now => {
-      if (start === undefined) start = now;
-      if (reduced.matches) { speed.textContent = to + ' MB'; return; }
-      const t = Math.min((now - start) / 900, 1);
-      speed.textContent = Math.round(from + (to - from) * (1 - (1 - t) ** 3)) + ' MB';
-      countFrame = t < 1 ? requestAnimationFrame(tick) : undefined;
-    };
-    speed.textContent = from + ' MB';
-    countFrame = requestAnimationFrame(tick);
-  }
-  const onMotionChange = () => {
-    if (!reduced.matches || countFrame === undefined) return;
-    cancelAnimationFrame(countFrame);
-    countFrame = undefined;
-    speed.textContent = '150 MB';
-  };
-  // Safari before 14 only has addListener.
-  if (reduced.addEventListener) reduced.addEventListener('change', onMotionChange);
-  else reduced.addListener(onMotionChange);
-
   const playOnce = (el, cls, name, delay) => {
     if (delay !== undefined) el.style.setProperty('--i', delay);
     el.classList.add(cls);
@@ -297,23 +175,6 @@
       }, { rootMargin: margin, threshold });
       targets.forEach(target => observer.observe(target));
     };
-    // The measurements: the rules draw and the memory figure counts down.
-    const stats = document.querySelector('.stats');
-    if (below(stats)) watch([stats], .2, .25, () => {
-      if (reduced.matches) return;
-      playOnce(stats, 'is-revealing', 'rule-in');
-      countDown();
-    });
-
-    // Screenshots wait dimmed below the fold and the lamp comes up as they enter,
-    // so a picture already on screen never darkens.
-    const shots = [...document.querySelectorAll('.pair .shot, .duo .shot, .shot--video')].filter(below);
-    if (!reduced.matches) shots.forEach(shot => shot.classList.add('is-dim'));
-    watch(shots, .04, 0, shot => {
-      shot.classList.remove('is-dim');
-      if (!reduced.matches) playOnce(shot, 'is-revealing', 'lamp');
-    });
-
     // Download rows: an amber pass along each row's rule as it comes up; rows
     // entering together follow each other.
     const rows = [...document.querySelectorAll('.sched .row')].filter(below);
@@ -333,36 +194,10 @@
     }
   }
 
-  const film = document.querySelector('.film__image');
-  const photo = film.querySelector('img');
-  const leader = film.querySelector('.film__leader');
-
-  const edges = [...document.querySelectorAll('.film__edge')];
-  edges.forEach(edge => {
-    const feed = document.createElement('span');
-    feed.className = 'film__feed';
-    feed.setAttribute('aria-hidden', 'true');
-    edge.append(feed);
-  });
-
-  function openFilm() {
-    const rect = film.getBoundingClientRect();
-    if (reduced.matches || document.hidden || rect.bottom <= 0 || rect.top >= innerHeight) return;
-    leader.classList.add('is-playing');
-    leader.addEventListener('animationend', () => leader.classList.remove('is-playing'), { once: true });
-    edges.forEach(edge => playOnce(edge, 'is-feeding', 'corners-back'));
-  }
-
-  if (!reduced.matches) {
-    if (photo.decode) photo.decode().then(openFilm).catch(() => {});
-    else if (photo.complete && photo.naturalWidth) openFilm();
-    else photo.addEventListener('load', openFilm, { once: true });
-  }
-
   let resizeFrame;
   window.addEventListener('resize', () => {
     cancelAnimationFrame(resizeFrame);
-    resizeFrame = requestAnimationFrame(() => { updatePosition(); placePill(true); placeMark(true); });
+    resizeFrame = requestAnimationFrame(() => { updatePosition(); placeMark(true); });
   });
-  if (document.fonts) document.fonts.ready.then(() => { updatePosition(); placePill(true); placeMark(true); });
+  if (document.fonts) document.fonts.ready.then(() => { updatePosition(); placeMark(true); });
 })();
