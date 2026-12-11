@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install Origin on Mac</title>
+  <meta name="description" content="Install the Origin beta on an Apple silicon Mac and sign in to your account.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Install Origin on Mac">
+  <meta property="og:description" content="A step-by-step guide to installing the Origin beta on your Mac.">
+  <meta property="og:url" content="https://betterstremio.github.io/mac/">
+  <meta property="og:image" content="https://betterstremio.github.io/share.jpg">
+  <meta name="theme-color" content="#121214">
+  <link rel="canonical" href="https://betterstremio.github.io/mac/">
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../tv/guide.css">
+  <script src="../tv/download.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav__bar">
+      <a class="nav__logo" href="../" aria-label="Origin home">
+        <img class="wm" src="../assets/wordmark.svg" width="2586" height="1002" alt="">
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap tv-guide" id="main">
+    <h1>Install Origin on Mac</h1>
+    <p class="tv-guide__intro">The Mac beta requires an Apple silicon Mac (M1 or newer) and macOS 11 or later. Check your chip and macOS version under <strong>Apple menu → About This Mac</strong>.</p>
+
+    <ol class="tv-guide__steps">
+      <li>
+        <h2>Copy Origin to Applications</h2>
+        <p>Download the <code>.dmg</code> file and open it from <strong>Downloads</strong>. Drag <strong>Origin</strong> into the <strong>Applications</strong> folder.</p>
+        <a class="btn btn--primary tv-guide__download" data-release-feed="../updates/io.github.betterstremio.origin/macos-arm64.dmg.json" data-package-suffix="macos-arm64.dmg" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_macos-arm64.dmg">Download Origin for Mac</a>
+      </li>
+      <li>
+        <h2>Allow Origin to open</h2>
+        <p>This beta is unsigned, so macOS may block the first launch. Press <strong>Command + Space</strong>, type <strong>Terminal</strong>, and press <strong>Return</strong>. Paste this command and press <strong>Return</strong> again. It applies to the copy of Origin you put in Applications.</p>
+        <pre class="tv-guide__command"><code>xattr -dr com.apple.quarantine /Applications/Origin.app</code></pre>
+        <p>Open <strong>Applications</strong> in Finder and double-click <strong>Origin</strong>.</p>
+      </li>
+      <li>
+        <h2>Sign in</h2>
+        <p>In Origin, choose <strong>Nuvio</strong> and sign into your own account to load your add-ons. If you use Stremio, choose <strong>Stremio</strong> on the sign-in screen.</p>
+      </li>
+    </ol>
+
+    <section class="tv-guide__help" aria-labelledby="help">
+      <h2 id="help">Updates and troubleshooting</h2>
+      <p>Get new versions from <strong>Settings → About</strong> in Origin. If Origin keeps bouncing in the Dock without opening, force-quit it, then run the command in step 2 and reopen Origin.</p>
+      <p><a class="quiet" href="https://github.com/betterstremio/origin#mac-beta">Full Origin Mac instructions</a></p>
+    </section>
+
+    <nav class="tv-guide__links" aria-label="Other device setup guides">
+      <a class="quiet" href="../windows/">Windows guide</a>
+      <a class="quiet" href="../tv/">Android TV guide</a>
+      <a class="quiet" href="../webos/">LG webOS guide</a>
+      <a class="quiet" href="../tizen/">Samsung Tizen guide</a>
+    </nav>
+  </main>
+</body>
+</html>

@@ -67,7 +67,18 @@
 }
 
 .tv-guide__download {
+  display: flex;
+  width: fit-content;
   margin-block: 12px 4px;
+}
+
+.tv-guide__command {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--night);
+  white-space: pre-wrap;
 }
 
 .tv-guide__help,
