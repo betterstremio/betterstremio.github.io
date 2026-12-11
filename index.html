@@ -267,18 +267,24 @@
     </div>
   </section>
 
-  <section class="section" id="android" aria-labelledby="android-h">
-    <div class="wrap android-feature">
-      <div class="android-feature__copy">
-        <h2 id="android-h">Find a stream on Android</h2>
-        <p>Open Streams on a title to compare sources. Drag the sheet to expand it. It groups sources by add-on and can show resolution, audio and file size.</p>
-        <p>If playback fails, you can retry it or choose another stream.</p>
-        <a class="quiet" href="#download-more">Get the Android beta</a>
+  <section class="section" id="mobile" aria-labelledby="mobile-h">
+    <div class="wrap mobile-streams">
+      <div class="mobile-streams__intro">
+        <h2 id="mobile-h">Find a stream on mobile</h2>
+        <p>Open Streams on a title to compare sources. Drag the sheet to expand it and see details like resolution, audio and file size when available.</p>
       </div>
-      <figure class="android-feature__shot">
-        <img src="media/v31/phone.webp" width="720" height="1600" alt="Origin on Android with the stream sheet open, highlighting the recommended source above the 1080p and 720p options." loading="lazy" decoding="async">
-        <figcaption>Origin on a Pixel 7 emulator with demo streams.</figcaption>
-      </figure>
+      <div class="mobile-streams__platforms">
+        <article class="mobile-streams__platform" aria-labelledby="mobile-ios-h">
+          <h3 id="mobile-ios-h">iOS</h3>
+          <img src="media/v31/phone-ios.webp" width="720" height="1566" alt="The Origin stream picker on iPhone, with 1080p and 720p options from the demo add-on." loading="lazy" decoding="async">
+          <a class="quiet" href="#download-ios">iPhone and iPad installation</a>
+        </article>
+        <article class="mobile-streams__platform" id="android" aria-labelledby="mobile-android-h">
+          <h3 id="mobile-android-h">Android</h3>
+          <img src="media/v31/phone.webp" width="720" height="1600" alt="The Origin stream picker on Android, with the recommended source above the 1080p and 720p options." loading="lazy" decoding="async">
+          <a class="quiet" href="#download-more">Get the Android beta</a>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -391,7 +397,7 @@
           <div><span class="lbl">Install</span>Installed with Apps2Samsung in Developer Mode. It builds on Stremio Origin’s Samsung port, which works best on TVs from about 2018 to 2020. <a class="quiet" href="https://github.com/betterstremio/origin/blob/main/docs/tizen.md">Read the Samsung guide</a></div>
           <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_tizen-beta.tpk">Download TPK</a></div>
         </li>
-        <li class="row" data-release-asset="io.github.betterstremio.origin_3.1.0_ios.ipa">
+        <li class="row" id="download-ios" data-release-asset="io.github.betterstremio.origin_3.1.0_ios.ipa">
           <div class="row__name"><img src="assets/icons/mac.svg" alt="" width="40" height="40" loading="lazy"><h3>iPhone and iPad</h3></div>
           <div><span class="lbl">Needs</span>iOS or iPadOS 15 or later</div>
           <div><span class="lbl">Files</span><span class="asset-state" data-asset-state>Awaiting the official IPA.</span></div>

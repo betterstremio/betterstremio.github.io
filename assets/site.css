@@ -197,17 +197,19 @@ fieldset.picker { display: none; border: 0; margin: 0; padding: 0; min-width: 0;
 
 /* New release information and additional screenshots. */
 .subtitles-shot img { width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 8px; }
-.android-feature__shot figcaption, .subtitles-shot figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; }
+.subtitles-shot figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; }
 @media (min-width: 1024px) {
   .live-guide, .live-guide__copy { margin-top: 12px; }
 }
-.android-feature { display: grid; align-items: center; gap: clamp(24px, 5vw, 78px); max-width: 920px; }
-.android-feature__copy p { color: var(--muted); margin-top: 14px; }
-.android-feature__copy .quiet { margin-top: 10px; }
-.android-feature__shot { width: min(100%, 300px); justify-self: center; }
-.android-feature__shot img { width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 18px; }
-@media (min-width: 720px) {
-  .android-feature { grid-template-columns: minmax(0, 1fr) minmax(240px, 310px); }
+#mobile, #android, #download-ios, #download-more { scroll-margin-block-start: 76px; }
+.mobile-streams { max-width: 780px; text-align: center; }
+.mobile-streams__intro p { max-width: 47ch; margin: 14px auto 0; color: var(--muted); }
+.mobile-streams__platforms { display: grid; gap: clamp(32px, 5vw, 72px); margin: clamp(28px, 4vw, 48px) auto 0; }
+.mobile-streams__platform { display: grid; justify-items: center; gap: 12px; }
+.mobile-streams__platform img { display: block; width: auto; height: auto; max-width: min(100%, 272px); border: 1px solid var(--line-strong); border-radius: 18px; }
+@media (min-width: 560px) {
+  .mobile-streams__platforms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mobile-streams__platform { grid-template-rows: subgrid; grid-row: span 3; }
 }
 .feature-lines p { margin-top: 6px; color: var(--muted); font-size: 15px; }
 .feature-lines { display: grid; }
