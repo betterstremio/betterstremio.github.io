@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install Origin on LG webOS</title>
+  <meta name="description" content="Install Origin on an LG TV with Homebrew Channel or LG Developer Mode.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Install Origin on LG webOS">
+  <meta property="og:description" content="Choose the Homebrew Channel or Developer Mode setup for your LG TV.">
+  <meta property="og:url" content="https://betterstremio.github.io/webos/">
+  <meta property="og:image" content="https://betterstremio.github.io/share.jpg">
+  <meta name="theme-color" content="#121214">
+  <link rel="canonical" href="https://betterstremio.github.io/webos/">
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../tv/guide.css">
+  <script src="../tv/download.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav__bar">
+      <a class="nav__logo" href="../" aria-label="Origin home">
+        <img class="wm" src="../assets/wordmark.svg" width="2586" height="1002" alt="">
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap tv-guide" id="main">
+    <h1>Install Origin on an LG TV</h1>
+    <p class="tv-guide__intro">For LG TVs running webOS 3 or later.</p>
+
+    <section class="tv-guide__section" aria-labelledby="homebrew">
+      <h2 id="homebrew">Already have Homebrew Channel?</h2>
+      <ol class="tv-guide__steps">
+        <li>
+          <h3>Add the Origin repository</h3>
+          <p>On the TV, open <strong>Homebrew Channel → Settings</strong> and add this repository address.</p>
+          <p><code>https://betterstremio.github.io/<wbr>webos/apps.json</code></p>
+        </li>
+        <li>
+          <h3>Install Origin</h3>
+          <p>Return to the Homebrew Channel app list, select <strong>Origin</strong>, and install it. Updates appear in Homebrew Channel.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="tv-guide__section" aria-labelledby="developer-mode">
+      <h2 id="developer-mode">Set up with LG Developer Mode</h2>
+      <p>You’ll need an LG Developer account and a computer on the same network as the TV.</p>
+      <ol class="tv-guide__steps">
+        <li>
+          <h3>Turn on Developer Mode</h3>
+          <p>From the LG Content Store on your TV, install <strong>Developer Mode</strong>. Open it, sign into your LG Developer account, and turn on <strong>Dev Mode Status</strong>. The TV will restart. Open Developer Mode again, turn on <strong>Key Server</strong>, and leave the app on screen.</p>
+          <p><a class="quiet" href="https://webostv.developer.lge.com/develop/getting-started/developer-mode-app">LG Developer Mode instructions</a></p>
+        </li>
+        <li>
+          <h3>Connect your computer to the TV</h3>
+          <p>Install <a href="https://github.com/webosbrew/dev-manager-desktop/releases/latest">webOS Dev Manager</a> on your computer. Select <strong>Add Device</strong> and use the IP address and passphrase shown in Developer Mode on the TV.</p>
+        </li>
+        <li>
+          <h3>Install the Origin package</h3>
+          <p>Download the file below on your computer. In webOS Dev Manager, select your TV and install the downloaded <code>.ipk</code> file.</p>
+          <a class="btn btn--primary tv-guide__download" data-release-feed="api/apps/io.github.betterstremio.origin/manifest.json" data-package-suffix="arm.ipk" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_arm.ipk">Download Origin for LG</a>
+          <p>Use <strong>Extend</strong> in the TV’s Developer Mode app before the session expires. LG removes apps installed this way when Developer Mode turns off.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="tv-guide__help" aria-labelledby="sign-in">
+      <h2 id="sign-in">Sign in on the TV</h2>
+      <p>Open <strong>Origin</strong>, choose <strong>Nuvio</strong>, and scan the QR code with your phone to sign into your own account and approve the TV. If you use Stremio, choose <strong>Stremio</strong> on the sign-in screen.</p>
+    </section>
+
+    <nav class="tv-guide__links" aria-label="Other TV setup guides">
+      <a class="quiet" href="../tv/">Android TV guide</a>
+      <a class="quiet" href="../tizen/">Samsung Tizen guide</a>
+    </nav>
+  </main>
+</body>
+</html>

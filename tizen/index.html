@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install the Origin preview on Samsung Tizen</title>
+  <meta name="description" content="Install the Origin preview on a Samsung Tizen TV using Apps2Samsung and Developer Mode.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Install the Origin preview on Samsung Tizen">
+  <meta property="og:description" content="Use a computer on the same network as your TV to install Origin with Apps2Samsung.">
+  <meta property="og:url" content="https://betterstremio.github.io/tizen/">
+  <meta property="og:image" content="https://betterstremio.github.io/share.jpg">
+  <meta name="theme-color" content="#121214">
+  <link rel="canonical" href="https://betterstremio.github.io/tizen/">
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../tv/guide.css">
+  <script src="../tv/download.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav__bar">
+      <a class="nav__logo" href="../" aria-label="Origin home">
+        <img class="wm" src="../assets/wordmark.svg" width="2586" height="1002" alt="">
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap tv-guide" id="main">
+    <h1>Install Origin on a Samsung TV</h1>
+    <p class="tv-guide__intro">The Samsung build is a preview for Tizen 4 or later. The Origin project has yet to verify it on a Samsung TV.</p>
+
+    <ol class="tv-guide__steps">
+      <li>
+        <h2>Get Apps2Samsung and Origin</h2>
+        <p>On a computer connected to the same network as the TV, install <a href="https://github.com/Apps2Samsung/Apps2Samsung#get-it">Apps2Samsung</a> and download this Origin package.</p>
+        <a class="btn btn--primary tv-guide__download" data-release-feed="../updates/io.github.betterstremio.origin/tizen-beta.tpk.json" data-package-suffix="tizen-beta.tpk" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_tizen-beta.tpk">Download Origin for Samsung</a>
+      </li>
+      <li>
+        <h2>Turn on Developer Mode</h2>
+        <p>Open <strong>Apps</strong> on the Samsung TV and enter <strong>12345</strong> using the remote or on-screen number pad. Turn on <strong>Developer Mode</strong>. In <strong>Host PC IP</strong>, enter your computer’s local IPv4 address from its network settings, select <strong>OK</strong>, then restart the TV.</p>
+      </li>
+      <li>
+        <h2>Install the Origin package</h2>
+        <p>Open <strong>Apps2Samsung</strong> on your computer and select your TV. Choose <strong>Install a file…</strong> and select the <code>.tpk</code> you downloaded. If asked, sign into Samsung so Apps2Samsung can create a signing certificate for your TV.</p>
+      </li>
+      <li>
+        <h2>Sign in on the TV</h2>
+        <p>Open <strong>Origin</strong> from Apps, choose <strong>Nuvio</strong>, and scan the QR code with your phone to sign into your own account and approve the TV. If you use Stremio, choose <strong>Stremio</strong> on the sign-in screen.</p>
+      </li>
+    </ol>
+
+    <section class="tv-guide__help" aria-labelledby="help">
+      <h2 id="help">Updates and troubleshooting</h2>
+      <p>To update, install the new package over the existing app in Apps2Samsung using the same signing profile. Leave <strong>Uninstall installed version first</strong> off to keep your sign-in and settings.</p>
+      <p><a class="quiet" href="https://github.com/betterstremio/origin/blob/main/docs/tizen.md">Full Origin Samsung instructions</a></p>
+    </section>
+
+    <nav class="tv-guide__links" aria-label="Other TV setup guides">
+      <a class="quiet" href="../tv/">Android TV guide</a>
+      <a class="quiet" href="../webos/">LG webOS guide</a>
+    </nav>
+  </main>
+</body>
+</html>

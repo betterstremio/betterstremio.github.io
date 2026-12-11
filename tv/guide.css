@@ -50,12 +50,14 @@
   font-weight: 700;
 }
 
-.tv-guide__steps h2 {
+.tv-guide__steps h2,
+.tv-guide__steps h3 {
   display: inline;
 }
 
 .tv-guide__steps p,
-.tv-guide__help p {
+.tv-guide__help p,
+.tv-guide__section > p {
   margin-top: 8px;
 }
 
@@ -64,10 +66,24 @@
   overflow-wrap: anywhere;
 }
 
-#tv-download {
+.tv-guide__download {
   margin-block: 12px 4px;
 }
 
-.tv-guide__help {
+.tv-guide__help,
+.tv-guide__section {
   margin-top: 28px;
+}
+
+.tv-guide__section .tv-guide__steps {
+  margin-top: 14px;
+}
+
+.tv-guide__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+  padding-top: 8px;
 }

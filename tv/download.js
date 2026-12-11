@@ -1,14 +1,15 @@
-const download = document.getElementById('tv-download');
-const releaseInfo = '../updates/io.github.betterstremio.origin/android.apk.json';
-const universalApk = /^https:\/\/github\.com\/betterstremio\/origin\/releases\/download\/v[^/]+\/io\.github\.betterstremio\.origin_[^/]+_android\.apk$/;
+const download = document.querySelector('[data-release-feed]');
+const releaseAsset = /^https:\/\/github\.com\/betterstremio\/origin\/releases\/download\/v[^/]+\/io\.github\.betterstremio\.origin_[^/]+$/;
 
 async function updateDownload() {
   try {
-    const response = await fetch(releaseInfo);
+    const response = await fetch(download.dataset.releaseFeed);
     if (!response.ok) return;
 
     const { ipkUrl } = await response.json();
-    if (universalApk.test(ipkUrl)) download.href = ipkUrl;
+    if (typeof ipkUrl === 'string' && releaseAsset.test(ipkUrl) && ipkUrl.endsWith('_' + download.dataset.packageSuffix)) {
+      download.href = ipkUrl;
+    }
   } catch {
     // Keep the working release link in the HTML if the update feed is unavailable.
   }
