@@ -173,7 +173,6 @@ fieldset.picker { display: none; border: 0; margin: 0; padding: 0; min-width: 0;
 }
 @media (max-width: 480px) {
   .picker label { padding-inline: 8px; }
-  /* Six devices wrap to three rows on phones: keep the empty-state link on the first screen. */
   .office { margin-top: 16px; }
   .picker__opts { margin-top: 8px; gap: 6px; }
 }
@@ -195,6 +194,36 @@ fieldset.picker { display: none; border: 0; margin: 0; padding: 0; min-width: 0;
 .panel__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 20px; }
 .panel__actions .btn { margin-top: 0; }
 .panel .btn { margin-top: 20px; }
+
+/* Release notes use the same edge and stock as the opening frame. */
+.release__layout {
+  display: grid;
+  gap: clamp(24px, 5vw, 72px);
+}
+@media (min-width: 860px) {
+  .release__layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+}
+.release__version, .release__reel dt, .asset-state {
+  color: var(--accent);
+  font: 500 13px/1.5 ui-monospace, Consolas, monospace;
+}
+.release__version { margin-bottom: 10px; }
+.release__intro .quiet { margin-top: 12px; }
+.release__reel { border-left: 3px solid var(--accent); background: var(--stock); }
+.release__reel > div {
+  display: grid;
+  align-items: baseline;
+  padding: clamp(16px, 3vw, 28px);
+  gap: 6px clamp(20px, 4vw, 48px);
+  border-bottom: 1px solid var(--line);
+}
+@media (min-width: 600px) {
+  .release__reel > div { grid-template-columns: 11ch minmax(0, 1fr); }
+}
+.release__reel dd { margin: 0; }
+.release__reel dd p { margin-top: 6px; color: var(--muted); font-size: 15px; }
+.asset-state { color: var(--muted); }
+.row a code { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Sections */
 .section { padding-block: clamp(56px, 6vw, 96px); }

@@ -77,6 +77,29 @@
   devicePanels.forEach(panel => { panel.hidden = true; });
   noDevice.hidden = false;
 
+  const releaseAssets = [...document.querySelectorAll('[data-release-asset]')];
+  const releaseUrl = releaseAssets[0]?.querySelector('[data-asset-link]').href;
+  if (releaseUrl) {
+    const tag = new URL(releaseUrl).pathname.split('/').pop();
+    fetch('https://api.github.com/repos/betterstremio/origin/releases/tags/' + encodeURIComponent(tag))
+      .then(response => response.ok ? response.json() : null)
+      .then(release => {
+        if (release?.tag_name !== tag || release.draft || release.prerelease || !Array.isArray(release.assets)) return;
+        releaseAssets.forEach(item => {
+          const name = item.dataset.releaseAsset;
+          const downloadUrl = releaseUrl.replace('/releases/tag/', '/releases/download/') + '/' + name;
+          const asset = release.assets.find(file => file.name === name && file.state === 'uploaded' &&
+            file.size > 0 && file.browser_download_url === downloadUrl);
+          if (!asset) return;
+          const link = item.querySelector('[data-asset-link]');
+          link.href = downloadUrl;
+          link.textContent = 'Download IPA';
+          item.querySelector('[data-asset-state]').textContent = (asset.size / 1000000).toFixed(1) + ' MB · IPA';
+        });
+      })
+      .catch(() => { /* Keep the link to the release when the live inventory is unavailable. */ });
+  }
+
   const tabList = document.querySelector('.tabs');
   const tabs = [...tabList.querySelectorAll('[role=tab]')];
   const tabPanels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
