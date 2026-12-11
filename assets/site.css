@@ -173,7 +173,6 @@ fieldset.picker { display: none; border: 0; margin: 0; padding: 0; min-width: 0;
 }
 @media (max-width: 480px) {
   .picker label { padding-inline: 8px; }
-  /* Six devices wrap to three rows on phones: keep the empty-state link on the first screen. */
   .office { margin-top: 16px; }
   .picker__opts { margin-top: 8px; gap: 6px; }
 }
@@ -193,8 +192,38 @@ fieldset.picker { display: none; border: 0; margin: 0; padding: 0; min-width: 0;
 .panel dd p + p { margin-top: 8px; }
 .panel code { font-size: 13px; }
 .panel__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 20px; }
-.panel__actions .btn { margin-top: 0; }
 .panel .btn { margin-top: 20px; }
+.panel__actions .btn { margin-top: 0; }
+
+/* New release information and additional screenshots. */
+.subtitles-shot img { width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 8px; }
+.subtitles-shot figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; }
+@media (min-width: 1024px) {
+  .live-guide, .live-guide__copy { margin-top: 12px; }
+}
+#mobile, #android, #download-ios, #download-more { scroll-margin-block-start: 76px; }
+.mobile-streams { max-width: 780px; text-align: center; }
+.mobile-streams__intro p { max-width: 47ch; margin: 14px auto 0; color: var(--muted); }
+.mobile-streams__platforms { display: grid; gap: clamp(32px, 5vw, 72px); margin: clamp(28px, 4vw, 48px) auto 0; }
+.mobile-streams__platform { display: grid; justify-items: center; gap: 12px; }
+.mobile-streams__platform img { display: block; width: auto; height: auto; max-width: min(100%, 272px); border: 1px solid var(--line-strong); border-radius: 18px; }
+@media (min-width: 560px) {
+  .mobile-streams__platforms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mobile-streams__platform { grid-template-rows: subgrid; grid-row: span 3; }
+}
+.feature-lines p { margin-top: 6px; color: var(--muted); font-size: 15px; }
+.feature-lines { display: grid; }
+.feature-lines article { border-top: 1px solid var(--line-strong); padding: 20px 0; }
+@media (min-width: 760px) {
+  .feature-lines { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 44px); }
+}
+.subtitles-shot { max-width: 920px; margin: 20px auto 0; }
+.release-history { margin-top: 34px; border-block: 1px solid var(--line-strong); }
+.release-history summary { padding-block: 16px; font-size: 17px; font-weight: 650; cursor: pointer; }
+.release-history li { display: grid; grid-template-columns: 65px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.release-history li a { color: var(--accent); }
+.release-history li span { color: var(--muted); font-size: 15px; }
+.asset-state { color: var(--muted); }
 
 /* Sections */
 .section { padding-block: clamp(56px, 6vw, 96px); }
@@ -386,3 +415,7 @@ fieldset.picker { display: none; border: 0; margin: 0; padding: 0; min-width: 0;
 @keyframes corners-back { 0%, 72% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 @keyframes rule-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Supplemental release content follows the existing tour and account screenshots. */
+#speed .feature-lines { margin-top: 24px; }
+.release-history li a, .asset-state { font: 500 13px/1.5 ui-monospace, Consolas, monospace; }

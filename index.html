@@ -1,11 +1,11 @@
 <!doctype html>
-<!-- Release edits: the version "3.0.14" and the file sizes appear in the hero release line, device picker, download list and footer. -->
+<!-- Release edits: the version "3.1.0" and the file sizes appear in the hero release line, device picker, download list and footer. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Origin — A fast, native streaming app</title>
-<meta name="description" content="Origin is a free, open-source native app for your own Stremio and Nuvio accounts and addons. It runs on LG webOS, Android TV, Fire TV, Android phones, Windows and Macs.">
+<meta name="description" content="Origin is a free, open-source native player for Stremio and Nuvio. Watch live channels, organise collections and tune playback on TV, Android, Windows or Mac.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Origin — A fast, native streaming app">
 <meta property="og:description" content="A free, open-source native app, written in C, for your own Stremio and Nuvio accounts and addons.">
@@ -24,7 +24,8 @@
   <div class="nav__bar">
     <a class="nav__logo" href="#top" aria-label="Origin, top of the page"><img class="wm" src="assets/wordmark.svg" width="2586" height="1002" alt=""></a>
     <nav class="nav__links" id="nav-links" aria-label="Main">
-      <a href="#speed">Speed</a>
+      <a href="#speed">Performance</a>
+      <a href="#new">What’s new</a>
       <a href="#tour">Tour</a>
       <a href="#accounts">Accounts</a>
       <a href="#upgrade">Upgrade</a>
@@ -42,8 +43,8 @@
     <div class="hero__opening">
       <div class="hero__intro">
         <h1 id="hero-h">Origin</h1>
-        <p class="hero__lead">A fast, native streaming app for your TV, phone, Windows PC and Mac.</p>
-        <p class="hero__release">Version <strong>3.0.14</strong> · Free · Open source · <span class="license">GPL-3.0</span></p>
+        <p class="hero__lead">A native streaming app for your TV, phone, Windows PC and Mac. Use your Stremio or Nuvio account to watch live channels and organise your own library.</p>
+        <p class="hero__release">Version <strong>3.1.0</strong> · <a href="#new">What’s new</a> · Free · Open source · <span class="license">GPL-3.0</span></p>
       </div>
       <figure class="film">
         <div class="film__stock">
@@ -58,7 +59,7 @@
           </div>
           <div class="film__edge" aria-hidden="true"></div>
         </div>
-        <figcaption><strong>About 0.5 s</strong> to the first row of pictures after Home opens on an LG C1.</figcaption>
+        <figcaption>Origin’s cinematic Home with a billboard and rows from your add-ons.</figcaption>
       </figure>
     </div>
 
@@ -72,6 +73,8 @@
           <input type="radio" name="device" id="d-mac" value="mac"><label for="d-mac">Mac (beta)</label>
           <input type="radio" name="device" id="d-phone" value="phone"><label for="d-phone">Android phone (beta)</label>
           <input type="radio" name="device" id="d-samsung" value="samsung"><label for="d-samsung">Samsung TV (preview)</label>
+          <input type="radio" name="device" id="d-ios" value="ios"><label for="d-ios">iPhone &amp; iPad</label>
+          <input type="radio" name="device" id="d-tvos" value="tvos"><label for="d-tvos">Apple TV</label>
         </div>
       </fieldset>
       <div class="panels" aria-live="polite">
@@ -80,71 +83,101 @@
           <p class="panel__name">LG webOS</p>
           <dl>
             <div><dt>Needs</dt><dd>webOS 3 or later</dd></div>
-            <div><dt>Install</dt><dd><p>Easiest: in the Homebrew Channel’s Settings add <code>https:/<wbr>/<wbr>betterstremio.github.io/<wbr>webos/<wbr>apps.json</code>, then install Origin from its list.</p><p>Or, in Developer Mode, install <code>io.github.betterstremio.origin_3.0.14_<wbr>arm.ipk</code> (5.6 MB).</p></dd></div>
+            <div><dt>Install</dt><dd><p>Easiest: in the Homebrew Channel’s Settings add <code>https:/<wbr>/<wbr>betterstremio.github.io/<wbr>webos/<wbr>apps.json</code>, then install Origin from its list.</p><p>Or, in Developer Mode, install <code>io.github.betterstremio.origin_3.1.0_<wbr>arm.ipk</code> (6.0 MB).</p></dd></div>
           </dl>
-          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a>
+          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_arm.ipk">Download IPK</a>
           <a class="quiet" href="#get">All install details</a>
         </div>
         <div class="panel" data-device="android">
           <p class="panel__name">Android TV, Google TV and Fire TV</p>
           <dl>
             <div><dt>Needs</dt><dd>Android 7.0 or later</dd></div>
-            <div><dt>Install</dt><dd><p>Most TVs and boxes: <code>io.github.betterstremio.origin_3.0.14_<wbr>android-arm64.apk</code> (7.3 MB).</p><p>Fire TV sticks and older boxes: <code>io.github.betterstremio.origin_3.0.14_<wbr>android-armv7.apk</code> (7.0 MB).</p><p>The Downloader app can fetch the file.</p></dd></div>
+            <div><dt>Install</dt><dd><p>Most TVs and boxes: <code>io.github.betterstremio.origin_3.1.0_<wbr>android-arm64.apk</code> (7.9 MB).</p><p>Fire TV sticks and older boxes: <code>io.github.betterstremio.origin_3.1.0_<wbr>android-armv7.apk</code> (7.5 MB).</p><p>Use the Downloader app or install from USB or ADB.</p></dd></div>
           </dl>
-          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a>
+          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_android-arm64.apk">Download ARM64 APK</a>
+          <a class="quiet" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_android-armv7.apk">Download ARMv7 APK</a>
+          <a class="quiet" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_android.apk">Download combined APK</a>
           <a class="quiet" href="#get">All install details</a>
         </div>
         <div class="panel" data-device="windows">
           <p class="panel__name">Windows</p>
           <dl>
             <div><dt>Needs</dt><dd>Windows 10 or 11, 64-bit</dd></div>
-            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.0.14_<wbr>windows_setup.exe</code> (45.0 MB, no admin prompt) or <code>io.github.betterstremio.origin_3.0.14_<wbr>windows_portable.zip</code> (59.8 MB).</p><p>The files are not code-signed, so SmartScreen says unknown publisher: choose More info, then Run anyway.</p></dd></div>
+            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.1.0_<wbr>windows_setup.exe</code> (44.9 MB, no admin prompt) or <code>io.github.betterstremio.origin_3.1.0_<wbr>windows_portable.zip</code> (59.9 MB).</p><p>The files are not code-signed, so SmartScreen says unknown publisher: choose More info, then Run anyway.</p></dd></div>
           </dl>
-          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a>
+          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_windows_setup.exe">Download Windows setup</a>
+          <a class="quiet" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_windows_portable.zip">Download portable ZIP</a>
           <a class="quiet" href="#get">All install details</a>
         </div>
         <div class="panel" data-device="mac">
           <p class="panel__name">Mac, beta</p>
           <dl>
             <div><dt>Needs</dt><dd>Apple Silicon (M1 or newer), macOS 11 or later</dd></div>
-            <div><dt>Install</dt><dd><p>Open <code>io.github.betterstremio.origin_3.0.9_<wbr>macos-arm64.dmg</code> (19.5 MB) and drag Origin to Applications.</p><p>Apple has not signed the app. Before you open it the first time, run <code>xattr -dr com.apple.quarantine /<wbr>Applications/<wbr>Origin.app</code> in Terminal, and again after each update. Without it, macOS may keep Origin from opening.</p></dd></div>
+            <div><dt>Install</dt><dd><p>Open <code>io.github.betterstremio.origin_3.1.0_<wbr>macos-arm64.dmg</code> (19.9 MB) and drag Origin to Applications.</p><p>Before the first launch, run <code>xattr -dr com.apple.quarantine /<wbr>Applications/<wbr>Origin.app</code> in Terminal. From 3.1.0, use Settings → About → Install for in-app updates.</p></dd></div>
           </dl>
-          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/tag/v3.0.9">Get it on GitHub</a>
+          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_macos-arm64.dmg">Download Mac DMG</a>
           <a class="quiet" href="#get">All install details</a>
         </div>
         <div class="panel" data-device="phone">
           <p class="panel__name">Android phones and tablets, beta</p>
           <dl>
             <div><dt>Needs</dt><dd>Android 7.0 or later</dd></div>
-            <div><dt>File</dt><dd><code>io.github.betterstremio.origin_3.0.14_<wbr>android-phone-beta.apk</code> (11.9 MB). It is a beta.</dd></div>
+            <div><dt>File</dt><dd><code>io.github.betterstremio.origin_3.1.0_<wbr>android-phone-beta.apk</code> (12.8 MB).</dd></div>
           </dl>
-          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a>
+          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_android-phone-beta.apk">Download Android APK</a>
           <a class="quiet" href="#get">All install details</a>
         </div>
         <div class="panel" data-device="samsung">
           <p class="panel__name">Samsung TVs, preview</p>
           <dl>
             <div><dt>Needs</dt><dd>Tizen 4 or later</dd></div>
-            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.0.14_<wbr>tizen-beta.tpk</code> (7.5 MB), installed with Apps2Samsung in Developer Mode. It has not yet been run on a Samsung TV.</p></dd></div>
+            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.1.0_<wbr>tizen-beta.tpk</code> (8.6 MB), installed with Apps2Samsung in Developer Mode.</p></dd></div>
           </dl>
-          <div class="panel__actions"><a class="btn btn--primary" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a><a class="quiet" href="https://github.com/betterstremio/origin/blob/main/docs/tizen.md">Read the Samsung guide</a></div>
+          <div class="panel__actions"><a class="btn btn--primary" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_tizen-beta.tpk">Download Samsung TPK</a><a class="quiet" href="https://github.com/betterstremio/origin/blob/main/docs/tizen.md">Read the Samsung guide</a></div>
           <a class="quiet" href="#get">All install details</a>
         </div>
+        <div class="panel" data-device="ios">
+          <p class="panel__name">iPhone and iPad</p>
+          <dl>
+            <div><dt>Needs</dt><dd>iOS or iPadOS 15 or later</dd></div>
+            <div><dt>Install</dt><dd>Sideload the IPA using AltStore, SideStore or Sideloadly.</dd></div>
+          </dl>
+          <div class="panel__actions" data-release-asset="io.github.betterstremio.origin_3.1.0_ios.ipa">
+            <span class="asset-state" data-asset-state>Awaiting the official IPA.</span>
+            <a class="btn btn--secondary" data-asset-link href="https://github.com/betterstremio/origin/releases/tag/v3.1.0">Check release assets</a>
+          </div>
+        </div>
+        <div class="panel" data-device="tvos">
+          <p class="panel__name">Apple TV</p>
+          <dl>
+            <div><dt>Needs</dt><dd>tvOS 15 or later</dd></div>
+            <div><dt>Install</dt><dd>Sign and install the IPA with Xcode or a sideloading tool that supports tvOS.</dd></div>
+          </dl>
+          <div class="panel__actions" data-release-asset="io.github.betterstremio.origin_3.1.0_tvos.ipa">
+            <span class="asset-state" data-asset-state>Awaiting the official IPA.</span>
+            <a class="btn btn--secondary" data-asset-link href="https://github.com/betterstremio/origin/releases/tag/v3.1.0">Check release assets</a>
+          </div>
+        </div>
       </div>
-      <p class="office__note">Origin needs a Stremio or Nuvio account. Addons you add list titles and return stream links. Origin ships empty and plays the links your addons return.</p>
+      <p class="office__note">Origin comes without a catalogue or streams. Sign in with your Stremio or Nuvio account and use your own add-ons.</p>
     </div>
   </section>
 
   <section class="section" id="speed" aria-labelledby="speed-h">
     <div class="wrap">
       <div class="head head--row">
-        <h2 id="speed-h">A fast app that uses little memory</h2>
-        <p>Every screen is drawn by the app itself in C, with no browser engine inside. Rows fetch their titles only as you get near them.</p>
+        <h2 id="speed-h">A fast app that uses less memory</h2>
+        <p>Origin draws its interface directly in C. Posters stay compressed in memory, and TV catalogue rows load as you approach them.</p>
       </div>
       <ul class="stats">
-        <li><strong><span class="visually-hidden">150 MB</span><span aria-hidden="true" data-count-from="300">150 MB</span></strong><span>Peak memory in our 3.0.0 poster test on an LG C1, down from about 300 MB. Posters stay compressed in memory.</span></li>
-        <li><strong>5.5 MB</strong><span>LG webOS package</span></li>
+        <li><strong><span class="visually-hidden">150 MB</span><span aria-hidden="true" data-count-from="300">150 MB</span></strong><span>Peak memory in the 3.0.0 poster test on an LG C1, down from about 300 MB in that comparison.</span></li>
+        <li><strong>6.0 MB</strong><span>LG webOS download in 3.1.0</span></li>
       </ul>
+      <div class="feature-lines">
+        <article><h3>Home uses less memory</h3><p>Cinematic Home preloads fewer backdrops. On TVs with up to 2 GB of RAM it loads fewer logos and decodes at most two images at once.</p></article>
+        <article><h3>Playback starts with less waiting</h3><p>Origin skips the separate request for stream size at startup and can start as soon as a suitable stream arrives. TV previews start off by default below 1,200 MB of RAM.</p></article>
+        <article><h3>More room for demanding video</h3><p>Automatic selection leaves more headroom for bursts in a stream’s bitrate. On LG webOS, heavy remuxes can read ahead and some MKV files that previously failed to resume can continue at the saved point.</p></article>
+      </div>
       <p class="runs"><span class="visually-hidden">Runs on: </span>LG webOS<i></i>Android TV<i></i>Google TV<i></i>Fire TV<i></i>Android phones<i></i>Windows<i></i>Mac (beta)<i></i>Samsung TV (preview)</p>
     </div>
   </section>
@@ -153,18 +186,19 @@
     <div class="wrap">
       <div class="head">
         <h2 id="tour-h">The tabs in the app</h2>
-        <p>Home, Shows, Movies, Anime, Catalogue and My List. Shows and Movies can use For You: about 36 rows built from what you watch, which needs your own free TMDB key.</p>
+        <p>Home, Shows, Movies, Anime, Catalogue and My List. On TV and desktop, the Live TV tab appears when a compatible add-on offers a channel catalogue. For You in Shows and Movies uses your watch history and needs a free TMDB key.</p>
       </div>
       <div class="tabs" id="tabs" role="tablist" aria-label="Tabs in the app">
         <button type="button" role="tab" id="tab-shows" aria-controls="tp-shows" aria-selected="true"><span>Shows</span></button>
         <button type="button" role="tab" id="tab-movies" aria-controls="tp-movies" aria-selected="false" tabindex="-1"><span>Movies</span></button>
         <button type="button" role="tab" id="tab-anime" aria-controls="tp-anime" aria-selected="false" tabindex="-1"><span>Anime</span></button>
         <button type="button" role="tab" id="tab-catalogue" aria-controls="tp-catalogue" aria-selected="false" tabindex="-1"><span>Catalogue</span></button>
+        <button type="button" role="tab" id="tab-live" aria-controls="tp-live" aria-selected="false" tabindex="-1"><span>Live TV</span></button>
       </div>
       <div class="tabpanels">
         <article class="tabpanel" id="tp-shows">
           <div class="shot"><picture><source type="image/avif" srcset="media/v3/shows-640.avif 640w, media/v3/shows-1280.avif 1280w, media/v3/shows-1920.avif 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/shows-640.webp 640w, media/v3/shows-1280.webp 1280w, media/v3/shows-1920.webp 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><img src="media/v3/shows-1280.webp" width="1920" height="1080" alt="The Shows tab: a billboard, then rows such as Watch again and Binge-worthy." loading="lazy" decoding="async"></picture></div>
-          <div class="cap"><h3>Shows tab</h3><p>A billboard, then rows picked for you, such as Watch again and Binge-worthy.</p></div>
+          <div class="cap"><h3>Shows tab</h3><p>Find shows picked for you, and resume from where you left off. When you finish an episode, the next one appears in Continue Watching.</p></div>
         </article>
         <article class="tabpanel" id="tp-movies">
           <div class="shot"><picture><source type="image/avif" srcset="media/v3/movies-640.avif 640w, media/v3/movies-1280.avif 1280w, media/v3/movies-1920.avif 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/movies-640.webp 640w, media/v3/movies-1280.webp 1280w, media/v3/movies-1920.webp 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><img src="media/v3/movies-1280.webp" width="1920" height="1080" alt="The Movies tab: a billboard, then rows of films." loading="lazy" decoding="async"></picture></div>
@@ -176,7 +210,23 @@
         </article>
         <article class="tabpanel" id="tp-catalogue">
           <div class="shot"><picture><source type="image/avif" srcset="media/v3/catalogue-640.avif 640w, media/v3/catalogue-1280.avif 1280w, media/v3/catalogue-1920.avif 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/catalogue-640.webp 640w, media/v3/catalogue-1280.webp 1280w, media/v3/catalogue-1920.webp 1920w" sizes="(min-width:1440px) 940px, (min-width:1024px) calc(75vw - 100px), calc(100vw - 48px)"><img src="media/v3/catalogue-1280.webp" width="1920" height="1080" alt="The Catalogue tab: your collections and the catalogues your addons offer." loading="lazy" decoding="async"></picture></div>
-          <div class="cap"><h3>Catalogue tab</h3><p>Your collections and every catalogue your addons offer.</p></div>
+          <div class="cap"><h3>Catalogue tab</h3><p>Browse your add-ons’ catalogues. Save films, series and anime to named collections from a title card.</p></div>
+        </article>
+        <article class="tabpanel" id="tp-live">
+          <div class="shot">
+            <picture>
+              <source type="image/webp" srcset="media/v31/live-720.webp 720w, media/v31/live-1440.webp 1440w" sizes="(min-width: 1024px) 65vw, 92vw">
+              <img src="media/v31/live-1440.webp" width="1440" height="810" alt="The Origin 3.1.0 Live TV tab with rows of demo channels." loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="cap"><h3>Live TV</h3><p>Browse channel rows by add-on. Save channels to find them again in Favourites.</p></div>
+          <figure class="shot live-guide" aria-labelledby="live-guide-h">
+            <picture>
+              <source type="image/webp" srcset="media/v31/guide-640.webp 640w, media/v31/guide-960.webp 960w" sizes="(min-width: 1024px) 65vw, 92vw">
+              <img src="media/v31/guide-960.webp" width="960" height="318" alt="Field Notes opened from Live TV, showing Into the Estuary on now and Wild Coast up next." loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <div class="cap live-guide__copy"><h3 id="live-guide-h">Now and next</h3><p>Open a channel from Live TV to view its schedule. Here, <em>Into the Estuary</em> is on now and <em>Wild Coast</em> is up next.</p></div>
         </article>
       </div>
     </div>
@@ -188,11 +238,11 @@
       <div class="pair">
         <figure class="pair__a">
           <div class="shot"><picture><source type="image/avif" srcset="media/v3/card-640.avif 640w, media/v3/card-1280.avif 1280w, media/v3/card-1920.avif 1920w" sizes="(min-width:1024px) 737px, calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/card-640.webp 640w, media/v3/card-1280.webp 1280w, media/v3/card-1920.webp 1920w" sizes="(min-width:1024px) 737px, calc(100vw - 48px)"><img src="media/v3/card-1280.webp" width="1920" height="1080" alt="A title card opened wide in a row, with its preview playing." loading="lazy" decoding="async"></picture></div>
-          <figcaption><h3>Preview cards</h3><p>Rest on a card and it opens wide. A short clip or trailer from IMDb plays in it, or you can turn previews off.</p></figcaption>
+          <figcaption><h3>Preview cards</h3><p>Pause on a card to open its wider preview. You can turn previews off, and smaller TVs start with them off by default.</p></figcaption>
         </figure>
         <figure class="pair__b">
           <div class="shot"><picture><source type="image/avif" srcset="media/v3/details-640.avif 640w, media/v3/details-1280.avif 1280w, media/v3/details-1920.avif 1920w" sizes="(min-width:1024px) 737px, calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/details-640.webp 640w, media/v3/details-1280.webp 1280w, media/v3/details-1920.webp 1920w" sizes="(min-width:1024px) 737px, calc(100vw - 48px)"><img src="media/v3/details-1280.webp" width="1920" height="1080" alt="A title’s details page with its cast and reviews." loading="lazy" decoding="async"></picture></div>
-          <figcaption><h3>Cast and reviews</h3><p>Open a title to see its details, its cast and its reviews.</p></figcaption>
+          <figcaption><h3>Cast and reviews</h3><p>Open a title to see its synopsis, cast and reviews. Open Similar after a film to find its sequels and prequels first, then suggestions shaped by language and watch history.</p></figcaption>
         </figure>
       </div>
     </div>
@@ -202,18 +252,72 @@
     <div class="wrap">
       <div class="head">
         <h2 id="accounts-h">Your accounts and profiles</h2>
-        <p>Stremio and Nuvio are streaming apps that use addons to find titles and streams. Origin ships empty: you bring your own account and addons. Sign in to either app with a QR code or email, or keep both signed in and switch under Settings, Account. Each keeps its own library and addons.</p>
+        <p>Sign in with Stremio or Nuvio and use your own add-ons. With either account, Origin lets you create profiles with their own library, watch progress and Continue Watching row. You can protect a profile with a PIN.</p>
       </div>
       <div class="duo">
         <figure>
-          <div class="shot"><picture><source type="image/avif" srcset="media/v3/profiles-640.avif 640w, media/v3/profiles-1280.avif 1280w, media/v3/profiles-1920.avif 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/profiles-640.webp 640w, media/v3/profiles-1280.webp 1280w, media/v3/profiles-1920.webp 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><img src="media/v3/profiles-1280.webp" width="1920" height="1080" alt="The profile picker with Nuvio profiles." loading="lazy" decoding="async"></picture></div>
-          <figcaption><h3>Nuvio profiles with PIN locks</h3><p>Add a profile from the picker, up to Nuvio’s limit of 6.</p></figcaption>
+          <div class="shot"><picture><source type="image/avif" srcset="media/v3/profiles-640.avif 640w, media/v3/profiles-1280.avif 1280w, media/v3/profiles-1920.avif 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/profiles-640.webp 640w, media/v3/profiles-1280.webp 1280w, media/v3/profiles-1920.webp 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><img src="media/v3/profiles-1280.webp" width="1920" height="1080" alt="The Origin profile picker with Alex, Sam, a PIN-protected Kids profile and an Add profile button." loading="lazy" decoding="async"></picture></div>
+          <figcaption><h3>Choose who’s watching</h3><p>Pick or add a profile from the same screen.</p></figcaption>
         </figure>
         <figure>
           <div class="shot"><picture><source type="image/avif" srcset="media/v3/profile-menu-640.avif 640w, media/v3/profile-menu-1280.avif 1280w, media/v3/profile-menu-1920.avif 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><source type="image/webp" srcset="media/v3/profile-menu-640.webp 640w, media/v3/profile-menu-1280.webp 1280w, media/v3/profile-menu-1920.webp 1920w" sizes="(min-width:1024px) 628px, (min-width:640px) calc(50vw - 72px), calc(100vw - 48px)"><img src="media/v3/profile-menu-1280.webp" width="1920" height="1080" alt="The profile menu open from the picture in the top bar." loading="lazy" decoding="async"></picture></div>
-          <figcaption><h3>Profile menu in the top bar</h3><p>Choose your picture in the top bar to change profile.</p></figcaption>
+          <figcaption><h3>Profile menu in the top bar</h3><p>Choose your picture in the top bar to change profiles. To change accounts, go to Settings → Account.</p></figcaption>
         </figure>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="mobile" aria-labelledby="mobile-h">
+    <div class="wrap mobile-streams">
+      <div class="mobile-streams__intro">
+        <h2 id="mobile-h">Find a stream on mobile</h2>
+        <p>Open Streams on a title to compare sources. Drag the sheet to expand it and see details like resolution, audio and file size when available.</p>
+      </div>
+      <div class="mobile-streams__platforms">
+        <article class="mobile-streams__platform" aria-labelledby="mobile-ios-h">
+          <h3 id="mobile-ios-h">iOS</h3>
+          <img src="media/v31/phone-ios.webp" width="720" height="1566" alt="The Origin stream picker on iPhone, with 1080p and 720p options from the demo add-on." loading="lazy" decoding="async">
+          <a class="quiet" href="#download-ios">iPhone and iPad installation</a>
+        </article>
+        <article class="mobile-streams__platform" id="android" aria-labelledby="mobile-android-h">
+          <h3 id="mobile-android-h">Android</h3>
+          <img src="media/v31/phone.webp" width="720" height="1600" alt="The Origin stream picker on Android, with the recommended source above the 1080p and 720p options." loading="lazy" decoding="async">
+          <a class="quiet" href="#download-more">Get the Android beta</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band release" id="new" aria-labelledby="new-h">
+    <div class="wrap">
+      <div class="head head--row">
+        <h2 id="new-h">What’s new in playback</h2>
+        <p>New choices for streams, subtitles and controls, with the full release history below.</p>
+      </div>
+      <div class="feature-lines">
+        <article><h3>Choose how autoplay picks</h3><p>Let Origin choose by audio language, resolution and source quality, or start with your first add-on. When a stream chosen automatically fails before the picture starts, Origin can try the next one. When the same release has the next episode, Origin tries to keep it.</p></article>
+        <article><h3>Set subtitles for how you read</h3><p>Choose which languages appear, prefer matching tracks in the file, and select Onest or Atkinson Hyperlegible Next. Adjust vertical position, opacity, outline and shadow. LG TVs can use a separate subtitle opacity for HDR.</p></article>
+        <article><h3>Use the screen and controls you have</h3><p>Shuffle released episodes across seasons. Use a gamepad on Windows or the native menu bar and shortcuts on Mac. Choose Auto or Prefer HDR10 for Dolby Vision sources.</p></article>
+      </div>
+      <figure class="subtitles-shot">
+        <picture>
+          <source type="image/webp" srcset="media/v31/subtitles-720.webp 720w, media/v31/subtitles-1440.webp 1440w" sizes="(min-width: 1000px) 920px, 92vw">
+          <img src="media/v31/subtitles-1440.webp" width="1440" height="810" alt="The Origin subtitles settings, showing custom languages, file subtitles first and the Atkinson Hyperlegible Next font." loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Settings → Subtitles on Origin 3.1.0.</figcaption>
+      </figure>
+      <details class="release-history">
+        <summary>Release history since 3.0.14</summary>
+        <ul>
+          <li><a href="https://github.com/betterstremio/origin/releases/tag/v3.1.0">3.1.0</a><span>Live TV, collections, Stremio profiles, Windows gamepads, more subtitle controls and the return of the Mac build.</span></li>
+          <li><a href="https://github.com/betterstremio/origin/releases/tag/v3.0.20">3.0.20</a><span>Share logs tries another provider and retries transient failures.</span></li>
+          <li><a href="https://github.com/betterstremio/origin/releases/tag/v3.0.19">3.0.19</a><span>LG webOS can resume more MKV files.</span></li>
+          <li><a href="https://github.com/betterstremio/origin/releases/tag/v3.0.18">3.0.18</a><span>Playback preferences, ranking controls and improved sharing of diagnostic logs.</span></li>
+          <li><a href="https://github.com/betterstremio/origin/releases/tag/v3.0.17">3.0.17</a><span>Better Similar suggestions, automatic stream fallback and Up to date status for airing series.</span></li>
+          <li><a href="https://github.com/betterstremio/origin/releases/tag/v3.0.16">3.0.16</a><span>Resume at the saved point, Up next in Continue Watching, subtitle position and encoding controls.</span></li>
+          <li><a href="https://github.com/betterstremio/origin/releases/tag/v3.0.15">3.0.15</a><span>Less background work on smaller TVs, first-add-on playback and original poster art.</span></li>
+        </ul>
+      </details>
     </div>
   </section>
 
@@ -246,52 +350,66 @@
   <section class="section band" id="get" aria-labelledby="get-h">
     <div class="wrap">
       <div class="head" id="download">
-        <h2 id="get-h">Download Origin 3.0.14</h2>
-        <p>Every file is on the latest GitHub release.</p>
+        <h2 id="get-h">Download Origin 3.1.0</h2>
+        <p>Install the build for your device or <a href="https://github.com/betterstremio/origin/releases/tag/v3.1.0">view all files for 3.1.0 on GitHub</a>.</p>
       </div>
       <div class="sched-head" aria-hidden="true"><span>Platform</span><span>Needs</span><span>Files</span><span>Install</span><span></span></div>
       <ul class="sched">
         <li class="row">
           <div class="row__name"><img src="assets/icons/lg.svg" alt="" width="40" height="19" loading="lazy"><h3>LG webOS</h3></div>
           <div><span class="lbl">Needs</span>webOS 3 or later</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.14_<wbr>arm.ipk</code> (5.6 MB)</div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.1.0_<wbr>arm.ipk</code> (6.0 MB)</div>
           <div><span class="lbl">Install</span>Easiest: in the Homebrew Channel’s Settings add <code>https:/<wbr>/<wbr>betterstremio.github.io/<wbr>webos/<wbr>apps.json</code>, then install Origin from its list. Or, in Developer Mode, install the .ipk.</div>
-          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_arm.ipk">Download IPK</a></div>
         </li>
         <li class="row">
           <div class="row__name"><img src="assets/icons/android.svg" alt="" width="40" height="40" loading="lazy"><h3>Android TV, Google TV and Fire TV</h3></div>
           <div><span class="lbl">Needs</span>Android 7.0 or later</div>
-          <div><span class="lbl">Files</span>Most TVs and boxes: <code>io.github.betterstremio.origin_3.0.14_<wbr>android-arm64.apk</code> (7.3 MB).<br>Fire TV sticks and older boxes: <code>io.github.betterstremio.origin_3.0.14_<wbr>android-armv7.apk</code> (7.0 MB).</div>
-          <div><span class="lbl">Install</span>The Downloader app can fetch the file.</div>
-          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
+          <div><span class="lbl">Files</span>Most TVs and boxes: <code>io.github.betterstremio.origin_3.1.0_<wbr>android-arm64.apk</code> (7.9 MB).<br>Fire TV sticks and older boxes: <a href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_android-armv7.apk"><code>io.github.betterstremio.origin_3.1.0_<wbr>android-armv7.apk</code></a> (7.5 MB).<br>Both architectures: <a href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_android.apk"><code>io.github.betterstremio.origin_3.1.0_<wbr>android.apk</code></a> (12.8 MB).</div>
+          <div><span class="lbl">Install</span>Use the Downloader app or install from USB or ADB.</div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_android-arm64.apk">Download ARM64 APK</a></div>
         </li>
         <li class="row" id="download-more">
           <div class="row__name"><img src="assets/icons/android.svg" alt="" width="40" height="40" loading="lazy"><h3>Android phones and tablets, beta</h3></div>
           <div><span class="lbl">Needs</span>Android 7.0 or later</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.14_<wbr>android-phone-beta.apk</code> (11.9 MB). It is a beta.</div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.1.0_<wbr>android-phone-beta.apk</code> (12.8 MB).</div>
           <div aria-hidden="true"></div>
-          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_android-phone-beta.apk">Download APK</a></div>
         </li>
         <li class="row">
           <div class="row__name"><img src="assets/icons/windows.svg" alt="" width="40" height="40" loading="lazy"><h3>Windows</h3></div>
           <div><span class="lbl">Needs</span>Windows 10 or 11, 64-bit</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.14_<wbr>windows_setup.exe</code> (45.0 MB, no admin prompt)<br><code>io.github.betterstremio.origin_3.0.14_<wbr>windows_portable.zip</code> (59.8 MB)</div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.1.0_<wbr>windows_setup.exe</code> (44.9 MB, no admin prompt)<br><a href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_windows_portable.zip"><code>io.github.betterstremio.origin_3.1.0_<wbr>windows_portable.zip</code></a> (59.9 MB)</div>
           <div><span class="lbl">Install</span>The files are not code-signed, so SmartScreen says unknown publisher: choose More info, then Run anyway. Each file is scanned with Microsoft Defender.</div>
-          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_windows_setup.exe">Download setup</a></div>
         </li>
         <li class="row">
           <div class="row__name"><img src="assets/icons/mac.svg" alt="" width="40" height="40" loading="lazy"><h3>Mac, beta</h3></div>
           <div><span class="lbl">Needs</span>Apple Silicon (M1 or newer), macOS 11 or later</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.9_<wbr>macos-arm64.dmg</code> (19.5 MB)</div>
-          <div><span class="lbl">Install</span>Drag Origin to Applications. Apple has not signed the app: before the first open, run <code>xattr -dr com.apple.quarantine /<wbr>Applications/<wbr>Origin.app</code> in Terminal. The keyboard works as the remote.</div>
-          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/tag/v3.0.9">Get it on GitHub</a></div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.1.0_<wbr>macos-arm64.dmg</code> (19.9 MB)</div>
+          <div><span class="lbl">Install</span>Drag Origin to Applications. Before the first launch, run <code>xattr -dr com.apple.quarantine /<wbr>Applications/<wbr>Origin.app</code> in Terminal. In-app updates are available under Settings → About.</div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_macos-arm64.dmg">Download DMG</a></div>
         </li>
         <li class="row">
           <div class="row__name"><img class="mark--samsung" src="assets/icons/samsung.svg" alt="" width="72" height="11" loading="lazy"><h3>Samsung TVs, preview</h3></div>
           <div><span class="lbl">Needs</span>Tizen 4 or later</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.14_<wbr>tizen-beta.tpk</code> (7.5 MB)</div>
-          <div><span class="lbl">Install</span>Installed with Apps2Samsung in Developer Mode. It has not yet been run on a Samsung TV. It builds on Stremio Origin’s Samsung port, which works best on TVs from about 2018 to 2020. <a class="quiet" href="https://github.com/betterstremio/origin/blob/main/docs/tizen.md">Read the Samsung guide</a></div>
-          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.1.0_<wbr>tizen-beta.tpk</code> (8.6 MB)</div>
+          <div><span class="lbl">Install</span>Installed with Apps2Samsung in Developer Mode. It builds on Stremio Origin’s Samsung port, which works best on TVs from about 2018 to 2020. <a class="quiet" href="https://github.com/betterstremio/origin/blob/main/docs/tizen.md">Read the Samsung guide</a></div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_tizen-beta.tpk">Download TPK</a></div>
+        </li>
+        <li class="row" id="download-ios" data-release-asset="io.github.betterstremio.origin_3.1.0_ios.ipa">
+          <div class="row__name"><img src="assets/icons/mac.svg" alt="" width="40" height="40" loading="lazy"><h3>iPhone and iPad</h3></div>
+          <div><span class="lbl">Needs</span>iOS or iPadOS 15 or later</div>
+          <div><span class="lbl">Files</span><span class="asset-state" data-asset-state>Awaiting the official IPA.</span></div>
+          <div><span class="lbl">Install</span>Sideload the IPA using AltStore, SideStore or Sideloadly.</div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" data-asset-link href="https://github.com/betterstremio/origin/releases/tag/v3.1.0">Check release assets</a></div>
+        </li>
+        <li class="row" data-release-asset="io.github.betterstremio.origin_3.1.0_tvos.ipa">
+          <div class="row__name"><img src="assets/icons/mac.svg" alt="" width="40" height="40" loading="lazy"><h3>Apple TV</h3></div>
+          <div><span class="lbl">Needs</span>tvOS 15 or later</div>
+          <div><span class="lbl">Files</span><span class="asset-state" data-asset-state>Awaiting the official IPA.</span></div>
+          <div><span class="lbl">Install</span>Sign and install the IPA with Xcode or a sideloading tool that supports tvOS.</div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" data-asset-link href="https://github.com/betterstremio/origin/releases/tag/v3.1.0">Check release assets</a></div>
         </li>
       </ul>
     </div>
@@ -301,7 +419,7 @@
     <div class="wrap">
       <div class="head">
         <h2 id="upgrade-h">Coming from 2.x or Stremio Origin</h2>
-        <p>What you do depends on the version you have and the device.</p>
+        <p>If you’re already on Origin 3.x, check Settings → About for an update. On Samsung, install the new TPK with Apps2Samsung. On older versions, use the steps below.</p>
       </div>
       <div class="faq">
         <div><h3>Both apps on one TV</h3><p>From 3.0.0 the app id is io.github.betterstremio.origin, so Origin and Stremio Origin no longer replace each other and both can be on one TV.</p></div>
@@ -317,7 +435,7 @@
 <footer class="footer">
   <div class="wrap">
     <div class="footer__call">
-      <h2>Get Origin 3.0.14</h2>
+      <h2>Get Origin 3.1.0</h2>
       <a class="btn btn--primary" href="#pick">Download the app</a>
     </div>
     <p class="bigmark" aria-hidden="true"><img src="assets/wordmark.svg" width="2586" height="1002" alt=""></p>
