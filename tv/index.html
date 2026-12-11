@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install Origin on Android TV</title>
+  <meta name="description" content="Install Origin on your Android TV or Google TV and sign in with your account.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Install Origin on Android TV">
+  <meta property="og:description" content="A step-by-step guide to installing Origin and signing in from your phone.">
+  <meta property="og:url" content="https://betterstremio.github.io/tv/">
+  <meta property="og:image" content="https://betterstremio.github.io/share.jpg">
+  <meta name="theme-color" content="#121214">
+  <link rel="canonical" href="https://betterstremio.github.io/tv/">
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="guide.css">
+  <script src="download.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav__bar">
+      <a class="nav__logo" href="../" aria-label="Origin home">
+        <img class="wm" src="../assets/wordmark.svg" width="2586" height="1002" alt="">
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap tv-guide" id="main">
+    <h1>Install Origin on Android TV</h1>
+    <p class="tv-guide__intro">For Android TV and Google TV running Android 7 or later. Have your TV remote and phone handy.</p>
+
+    <ol class="tv-guide__steps">
+      <li>
+        <h2>Get Downloader</h2>
+        <p>On your TV, open Google Play, search for <strong>Downloader by AFTVnews</strong>, and select <strong>Install</strong>.</p>
+      </li>
+      <li>
+        <h2>Download and install Origin</h2>
+        <p>Open Downloader on the TV, enter <code>betterstremio.github.io/tv</code> in the address box, and select <strong>Go</strong>. When this page opens on the TV, use the button below.</p>
+        <a class="btn btn--primary" id="tv-download" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_android.apk">Download Origin</a>
+        <p>When the download finishes, select <strong>Install</strong>. If Android blocks the install, open <strong>Settings</strong> from the prompt and turn on <strong>Allow from this source</strong> for Downloader. Go back and select <strong>Install</strong> again.</p>
+      </li>
+      <li>
+        <h2>Sign in from your phone</h2>
+        <p>Open <strong>Origin</strong> on the TV and choose <strong>Nuvio</strong>. Scan the QR code with your phone’s camera, then sign in to your Nuvio account and approve the TV. Origin will load your account’s add-ons. If you use Stremio, choose <strong>Stremio</strong> on the sign-in screen.</p>
+      </li>
+    </ol>
+
+    <section class="tv-guide__help" aria-labelledby="help">
+      <h2 id="help">Need help?</h2>
+      <p>If your add-ons haven’t appeared, open <strong>Settings → Addons → Sync addons now</strong> in Origin.</p>
+      <p><a class="quiet" href="https://github.com/betterstremio/origin#android-tv-google-tv-fire-tv-and-tv-boxes-nokia-nvidia-shield-and-others">Other ways to install Origin</a></p>
+    </section>
+  </main>
+</body>
+</html>

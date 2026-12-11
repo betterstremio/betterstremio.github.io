@@ -1,0 +1,73 @@
+.tv-guide {
+  max-width: 760px;
+  padding-block: clamp(24px, 5vw, 60px) 56px;
+}
+
+.tv-guide h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 730;
+  letter-spacing: -.035em;
+  line-height: 1.06;
+}
+
+.tv-guide h2 {
+  font-size: clamp(1.22rem, 3vw, 1.45rem);
+  line-height: 1.22;
+  text-wrap: initial;
+}
+
+.tv-guide p {
+  color: var(--muted);
+}
+
+.tv-guide strong {
+  color: var(--ink);
+}
+
+.tv-guide__intro {
+  margin-top: 12px;
+}
+
+.tv-guide__steps {
+  margin: 26px 0 0;
+  padding: 0;
+  list-style-position: inside;
+  background: var(--band);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.tv-guide__steps li {
+  padding: clamp(16px, 3vw, 24px);
+}
+
+.tv-guide__steps li + li {
+  border-top: 1px solid var(--line);
+}
+
+.tv-guide__steps li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.tv-guide__steps h2 {
+  display: inline;
+}
+
+.tv-guide__steps p,
+.tv-guide__help p {
+  margin-top: 8px;
+}
+
+.tv-guide code {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+#tv-download {
+  margin-block: 12px 4px;
+}
+
+.tv-guide__help {
+  margin-top: 28px;
+}
