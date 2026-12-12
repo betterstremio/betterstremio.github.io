@@ -40,9 +40,9 @@
       </li>
       <li>
         <h2>Allow Origin to open</h2>
-        <p>This beta is unsigned, so macOS may block the first launch. Press <strong>Command + Space</strong>, type <strong>Terminal</strong>, and press <strong>Return</strong>. Paste this command and press <strong>Return</strong> again. It applies to the copy of Origin you put in Applications.</p>
-        <pre class="tv-guide__command"><code>xattr -dr com.apple.quarantine /Applications/Origin.app</code></pre>
-        <p>Open <strong>Applications</strong> in Finder and double-click <strong>Origin</strong>.</p>
+        <p>Open <strong>Applications</strong> in Finder and double-click <strong>Origin</strong>. This beta is not signed by Apple, so the first time macOS says it can’t check Origin. Close that message with <strong>Done</strong> or <strong>OK</strong>, not <strong>Move to Trash</strong>.</p>
+        <p>Open <strong>Apple menu → System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> next to the message about Origin. Enter your Mac password and click <strong>Open Anyway</strong> again. On macOS 12 or earlier, it is <strong>System Preferences → Security &amp; Privacy</strong>.</p>
+        <p>You only do this once. Updates from <strong>Settings → About</strong> in Origin open straight away.</p>
       </li>
       <li>
         <h2>Sign in</h2>
@@ -52,7 +52,9 @@
 
     <section class="tv-guide__help" aria-labelledby="help">
       <h2 id="help">Updates and troubleshooting</h2>
-      <p>Get new versions from <strong>Settings → About</strong> in Origin. If Origin keeps bouncing in the Dock without opening, force-quit it, then run the command in step 2 and reopen Origin.</p>
+      <p>Get new versions from <strong>Settings → About</strong> in Origin.</p>
+      <p>If Origin keeps bouncing in the Dock without opening, which can happen on macOS 26, force-quit it with <strong>Option + Command + Esc</strong>. Press <strong>Command + Space</strong>, type <strong>Terminal</strong> and press <strong>Return</strong>. Paste this command, press <strong>Return</strong>, then open Origin again.</p>
+      <pre class="tv-guide__command"><code>xattr -dr com.apple.quarantine /Applications/Origin.app</code></pre>
       <p><a class="quiet" href="https://github.com/betterstremio/origin#mac-beta">Full Origin Mac instructions</a></p>
     </section>
 
