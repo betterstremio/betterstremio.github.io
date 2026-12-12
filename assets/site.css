@@ -177,7 +177,7 @@ fieldset.picker { display: none; border: 0; margin: 0; padding: 0; min-width: 0;
 }
 @media (max-width: 480px) {
   .picker label { padding-inline: 8px; }
-  /* Six devices wrap to three rows on phones: keep the empty-state link on the first screen. */
+  /* Eight devices wrap to four rows on phones: keep the empty-state link close. */
   .office { margin-top: 16px; }
   .picker__opts { margin-top: 8px; gap: 6px; }
 }

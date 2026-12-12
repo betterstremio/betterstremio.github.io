@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Install Origin on Mac</title>
-  <meta name="description" content="Install the Origin beta on an Apple silicon Mac and sign in to your account.">
+  <meta name="description" content="Install the Origin beta on a Mac with Apple silicon or an Intel chip and sign in to your account.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Install Origin on Mac">
   <meta property="og:description" content="A step-by-step guide to installing the Origin beta on your Mac.">
@@ -29,13 +29,14 @@
 
   <main class="wrap tv-guide" id="main">
     <h1>Install Origin on Mac</h1>
-    <p class="tv-guide__intro">The Mac beta requires an Apple silicon Mac (M1 or newer) and macOS 11 or later. Check your chip and macOS version under <strong>Apple menu → About This Mac</strong>.</p>
+    <p class="tv-guide__intro">The Mac beta runs on macOS 11 or later, on Macs with Apple silicon (M1 or newer) or an Intel chip. Check yours under <strong>Apple menu → About This Mac</strong>: <strong>Chip</strong> means Apple silicon, <strong>Processor</strong> means Intel.</p>
 
     <ol class="tv-guide__steps">
       <li>
         <h2>Copy Origin to Applications</h2>
-        <p>Download the <code>.dmg</code> file and open it from <strong>Downloads</strong>. Drag <strong>Origin</strong> into the <strong>Applications</strong> folder.</p>
-        <a class="btn btn--primary tv-guide__download" data-release-feed="../updates/io.github.betterstremio.origin/macos-arm64.dmg.json" data-package-suffix="macos-arm64.dmg" href="https://github.com/betterstremio/origin/releases/download/v3.1.0/io.github.betterstremio.origin_3.1.0_macos-arm64.dmg">Download Origin for Mac</a>
+        <p>Download the <code>.dmg</code> file for your Mac and open it from <strong>Downloads</strong>. Drag <strong>Origin</strong> into the <strong>Applications</strong> folder.</p>
+        <a class="btn btn--primary tv-guide__download" data-release-feed="../updates/io.github.betterstremio.origin/macos-arm64.dmg.json" data-package-suffix="macos-arm64.dmg" href="https://github.com/betterstremio/origin/releases/download/v3.2.0/io.github.betterstremio.origin_3.2.0_macos-arm64.dmg">Download for Apple silicon</a>
+        <a class="btn btn--primary tv-guide__download" data-release-feed="../updates/io.github.betterstremio.origin/macos-intel.dmg.json" data-package-suffix="macos-intel.dmg" href="https://github.com/betterstremio/origin/releases/download/v3.2.0/io.github.betterstremio.origin_3.2.0_macos-intel.dmg">Download for Intel</a>
       </li>
       <li>
         <h2>Allow Origin to open</h2>
@@ -45,7 +46,7 @@
       </li>
       <li>
         <h2>Sign in</h2>
-        <p>In Origin, choose <strong>Nuvio</strong> and sign into your own account to load your add-ons. If you use Stremio, choose <strong>Stremio</strong> on the sign-in screen.</p>
+        <p>In Origin, choose <strong>Nuvio</strong> and sign into your own account to load your add-ons. If your Nuvio account has a TMDB key, Origin uses it too. If you use Stremio, choose <strong>Stremio</strong> on the sign-in screen.</p>
       </li>
     </ol>
 
@@ -60,6 +61,8 @@
       <a class="quiet" href="../tv/">Android TV guide</a>
       <a class="quiet" href="../webos/">LG webOS guide</a>
       <a class="quiet" href="../tizen/">Samsung Tizen guide</a>
+      <a class="quiet" href="../iphone/">iPhone and iPad guide</a>
+      <a class="quiet" href="../appletv/">Apple TV guide</a>
     </nav>
   </main>
 </body>

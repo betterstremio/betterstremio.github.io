@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install Origin on iPhone and iPad</title>
+  <meta name="description" content="Sideload Origin on an iPhone or iPad with AltStore, SideStore or Sideloadly and sign in to your account.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Install Origin on iPhone and iPad">
+  <meta property="og:description" content="A step-by-step guide to installing Origin on your iPhone or iPad.">
+  <meta property="og:url" content="https://betterstremio.github.io/iphone/">
+  <meta property="og:image" content="https://betterstremio.github.io/share.jpg">
+  <meta name="theme-color" content="#121214">
+  <link rel="canonical" href="https://betterstremio.github.io/iphone/">
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../tv/guide.css">
+  <script src="../tv/download.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav__bar">
+      <a class="nav__logo" href="../" aria-label="Origin home">
+        <img class="wm" src="../assets/wordmark.svg" width="2586" height="1002" alt="">
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap tv-guide" id="main">
+    <h1>Install Origin on iPhone and iPad</h1>
+    <p class="tv-guide__intro">For iPhones and iPads with iOS or iPadOS 15 or later. Origin is not on the App Store: you install it yourself with AltStore, SideStore or Sideloadly, which sign it with your Apple ID. One file serves both iPhone and iPad.</p>
+
+    <ol class="tv-guide__steps">
+      <li>
+        <h2>Download the app file</h2>
+        <p>With AltStore or SideStore, download the <code>.ipa</code> file on the iPhone or iPad. With Sideloadly, download it on your Mac or PC.</p>
+        <a class="btn btn--primary tv-guide__download" data-release-feed="../updates/io.github.betterstremio.origin/ios.ipa.json" data-package-suffix="ios.ipa" href="https://github.com/betterstremio/origin/releases/download/v3.2.0/io.github.betterstremio.origin_3.2.0_ios.ipa">Download Origin for iPhone and iPad</a>
+      </li>
+      <li>
+        <h2>Install it</h2>
+        <p><strong>AltStore or SideStore:</strong> open <strong>My Apps</strong>, tap <strong>+</strong> and choose the <code>.ipa</code> from <strong>Downloads</strong>.</p>
+        <p><strong>Sideloadly:</strong> connect the iPhone or iPad to your computer, drag the <code>.ipa</code> into Sideloadly, enter your Apple ID and click <strong>Start</strong>.</p>
+      </li>
+      <li>
+        <h2>Allow Origin to open</h2>
+        <p>On iOS 16 or later, turn on <strong>Settings → Privacy &amp; Security → Developer Mode</strong> and restart when asked. If Origin says <strong>Untrusted Developer</strong>, go to <strong>Settings → General → VPN &amp; Device Management</strong>, tap your Apple ID and choose <strong>Trust</strong>.</p>
+      </li>
+      <li>
+        <h2>Sign in</h2>
+        <p>Open <strong>Origin</strong>, choose <strong>Nuvio</strong> and sign into your own account to load your add-ons. If your Nuvio account has a TMDB key, Origin uses it too. If you use Stremio, choose <strong>Stremio</strong> on the sign-in screen.</p>
+      </li>
+    </ol>
+
+    <section class="tv-guide__help" aria-labelledby="help">
+      <h2 id="help">Updates and re-signing</h2>
+      <p>With a free Apple ID, the signature lasts 7 days. Refresh Origin in AltStore or SideStore, or sign it again with Sideloadly, before then, or it stops opening. A paid Apple Developer account’s lasts a year.</p>
+      <p>When a new version is out, <strong>Settings → About</strong> in Origin hands it to AltStore or SideStore to install. Without either, it opens the download in your browser.</p>
+      <p><a class="quiet" href="https://github.com/betterstremio/origin#download">Full Origin download list</a></p>
+    </section>
+
+    <nav class="tv-guide__links" aria-label="Other device setup guides">
+      <a class="quiet" href="../appletv/">Apple TV guide</a>
+      <a class="quiet" href="../mac/">Mac guide</a>
+      <a class="quiet" href="../windows/">Windows guide</a>
+      <a class="quiet" href="../tv/">Android TV guide</a>
+      <a class="quiet" href="../webos/">LG webOS guide</a>
+      <a class="quiet" href="../tizen/">Samsung Tizen guide</a>
+    </nav>
+  </main>
+</body>
+</html>

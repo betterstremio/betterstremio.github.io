@@ -34,5 +34,29 @@
     "url": "https://github.com/betterstremio/betterstremio.github.io",
     "trademark": false,
     "note": "Generic laptop, not Apple's logo."
+  },
+  {
+    "file": "phone.svg",
+    "icon": "phone outline",
+    "name": "iPhone and iPad",
+    "kind": "mono",
+    "source": "drawn for this site",
+    "author": "Origin",
+    "licence": "GPL-3.0",
+    "url": "https://github.com/betterstremio/betterstremio.github.io",
+    "trademark": false,
+    "note": "Generic phone, not Apple's logo."
+  },
+  {
+    "file": "tv.svg",
+    "icon": "tv outline",
+    "name": "Apple TV",
+    "kind": "mono",
+    "source": "drawn for this site",
+    "author": "Origin",
+    "licence": "GPL-3.0",
+    "url": "https://github.com/betterstremio/betterstremio.github.io",
+    "trademark": false,
+    "note": "Generic TV, not Apple's logo."
   }
 ]

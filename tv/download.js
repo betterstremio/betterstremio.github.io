@@ -1,7 +1,6 @@
-const download = document.querySelector('[data-release-feed]');
 const releaseAsset = /^https:\/\/github\.com\/betterstremio\/origin\/releases\/download\/v[^/]+\/io\.github\.betterstremio\.origin_[^/]+$/;
 
-async function updateDownload() {
+async function updateDownload(download) {
   try {
     const response = await fetch(download.dataset.releaseFeed);
     if (!response.ok) return;
@@ -15,4 +14,4 @@ async function updateDownload() {
   }
 }
 
-updateDownload();
+document.querySelectorAll('[data-release-feed]').forEach(updateDownload);

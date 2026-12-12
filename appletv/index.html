@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install Origin on Apple TV</title>
+  <meta name="description" content="Sideload Origin on an Apple TV with Sideloadly and sign in to your account.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Install Origin on Apple TV">
+  <meta property="og:description" content="A step-by-step guide to installing Origin on your Apple TV.">
+  <meta property="og:url" content="https://betterstremio.github.io/appletv/">
+  <meta property="og:image" content="https://betterstremio.github.io/share.jpg">
+  <meta name="theme-color" content="#121214">
+  <link rel="canonical" href="https://betterstremio.github.io/appletv/">
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../tv/guide.css">
+  <script src="../tv/download.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav__bar">
+      <a class="nav__logo" href="../" aria-label="Origin home">
+        <img class="wm" src="../assets/wordmark.svg" width="2586" height="1002" alt="">
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap tv-guide" id="main">
+    <h1>Install Origin on Apple TV</h1>
+    <p class="tv-guide__intro">For Apple TVs with tvOS 15 or later. Origin is not on the App Store: you install it from a computer with Sideloadly, which signs it with your Apple ID. An Apple TV 4K has no USB port, so it needs Sideloadly on a Mac, over your home network.</p>
+
+    <ol class="tv-guide__steps">
+      <li>
+        <h2>Download the app file on your computer</h2>
+        <a class="btn btn--primary tv-guide__download" data-release-feed="../updates/io.github.betterstremio.origin/tvos.ipa.json" data-package-suffix="tvos.ipa" href="https://github.com/betterstremio/origin/releases/download/v3.2.0/io.github.betterstremio.origin_3.2.0_tvos.ipa">Download Origin for Apple TV</a>
+      </li>
+      <li>
+        <h2>Let the computer find the Apple TV</h2>
+        <p>Put the computer and the Apple TV on the same network. On the Apple TV, open <strong>Settings → Remotes and Devices → Remote App and Devices</strong> and stay on that screen.</p>
+      </li>
+      <li>
+        <h2>Install it with Sideloadly</h2>
+        <p>In Sideloadly, choose the Apple TV as the device, drag the <code>.ipa</code> into the window, enter your Apple ID and click <strong>Start</strong>. Type the code the TV shows to pair it. Origin then appears on the Home Screen.</p>
+      </li>
+      <li>
+        <h2>Sign in</h2>
+        <p>Open <strong>Origin</strong>, choose <strong>Nuvio</strong>, and scan the QR code with your phone to sign into your own account and approve the TV. If your Nuvio account has a TMDB key, Origin uses it too. If you use Stremio, choose <strong>Stremio</strong> on the sign-in screen.</p>
+      </li>
+    </ol>
+
+    <section class="tv-guide__help" aria-labelledby="help">
+      <h2 id="help">Updates and re-signing</h2>
+      <p>With a free Apple ID, the signature lasts 7 days: install Origin again with Sideloadly before then, or it stops opening. A paid Apple Developer account’s lasts a year.</p>
+      <p>When a new version is out, <strong>Settings → About</strong> in Origin says so. Install the new <code>.ipa</code> the same way as the first one.</p>
+      <p><a class="quiet" href="https://github.com/betterstremio/origin#download">Full Origin download list</a></p>
+    </section>
+
+    <nav class="tv-guide__links" aria-label="Other device setup guides">
+      <a class="quiet" href="../iphone/">iPhone and iPad guide</a>
+      <a class="quiet" href="../mac/">Mac guide</a>
+      <a class="quiet" href="../windows/">Windows guide</a>
+      <a class="quiet" href="../tv/">Android TV guide</a>
+      <a class="quiet" href="../webos/">LG webOS guide</a>
+      <a class="quiet" href="../tizen/">Samsung Tizen guide</a>
+    </nav>
+  </main>
+</body>
+</html>

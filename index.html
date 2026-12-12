@@ -1,11 +1,11 @@
 <!doctype html>
-<!-- Release edits: the version "3.0.14" and the file sizes appear in the hero release line, device picker, download list and footer. -->
+<!-- Release edits: the version "3.2.0" and the file sizes appear in the hero release line, device picker, download list and footer. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Origin — A fast, native streaming app</title>
-<meta name="description" content="Origin is a free, open-source native app for your own Stremio and Nuvio accounts and addons. It runs on LG webOS, Android TV, Fire TV, Android phones, Windows and Macs.">
+<meta name="description" content="Origin is a free, open-source native app for your own Stremio and Nuvio accounts and addons. It runs on LG webOS, Android TV, Fire TV, Android phones, Windows, Macs, iPhone, iPad and Apple TV.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Origin — A fast, native streaming app">
 <meta property="og:description" content="A free, open-source native app, written in C, for your own Stremio and Nuvio accounts and addons.">
@@ -43,7 +43,7 @@
       <div class="hero__intro">
         <h1 id="hero-h">Origin</h1>
         <p class="hero__lead">A fast, native streaming app for your TV, phone, Windows PC and Mac.</p>
-        <p class="hero__release">Version <strong>3.0.14</strong> · Free · Open source · <span class="license">GPL-3.0</span></p>
+        <p class="hero__release">Version <strong>3.2.0</strong> · Free · Open source · <span class="license">GPL-3.0</span></p>
       </div>
       <figure class="film">
         <div class="film__stock">
@@ -70,6 +70,8 @@
           <li><a class="quiet" href="tv/">Android TV</a></li>
           <li><a class="quiet" href="windows/">Windows</a></li>
           <li><a class="quiet" href="mac/">Mac</a></li>
+          <li><a class="quiet" href="iphone/">iPhone and iPad</a></li>
+          <li><a class="quiet" href="appletv/">Apple TV</a></li>
           <li><a class="quiet" href="tizen/">Samsung Tizen</a></li>
         </ul>
       </nav>
@@ -80,6 +82,8 @@
           <input type="radio" name="device" id="d-android" value="android"><label for="d-android">Android, Google &amp; Fire TV</label>
           <input type="radio" name="device" id="d-windows" value="windows"><label for="d-windows">Windows</label>
           <input type="radio" name="device" id="d-mac" value="mac"><label for="d-mac">Mac (beta)</label>
+          <input type="radio" name="device" id="d-iphone" value="iphone"><label for="d-iphone">iPhone &amp; iPad</label>
+          <input type="radio" name="device" id="d-appletv" value="appletv"><label for="d-appletv">Apple TV</label>
           <input type="radio" name="device" id="d-phone" value="phone"><label for="d-phone">Android phone (beta)</label>
           <input type="radio" name="device" id="d-samsung" value="samsung"><label for="d-samsung">Samsung TV (preview)</label>
         </div>
@@ -90,7 +94,7 @@
           <p class="panel__name">LG webOS</p>
           <dl>
             <div><dt>Needs</dt><dd>webOS 3 or later</dd></div>
-            <div><dt>Install</dt><dd><p>Easiest: in the Homebrew Channel’s Settings add <code>https:/<wbr>/<wbr>betterstremio.github.io/<wbr>webos/<wbr>apps.json</code>, then install Origin from its list.</p><p>Or, in Developer Mode, install <code>io.github.betterstremio.origin_3.0.14_<wbr>arm.ipk</code> (5.6 MB).</p></dd></div>
+            <div><dt>Install</dt><dd><p>Easiest: in the Homebrew Channel’s Settings add <code>https:/<wbr>/<wbr>betterstremio.github.io/<wbr>webos/<wbr>apps.json</code>, then install Origin from its list.</p><p>Or, in Developer Mode, install <code>io.github.betterstremio.origin_3.2.0_<wbr>arm.ipk</code> (5.7 MB).</p></dd></div>
           </dl>
           <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a>
           <a class="quiet" href="#get">All install details</a>
@@ -99,7 +103,7 @@
           <p class="panel__name">Android TV, Google TV and Fire TV</p>
           <dl>
             <div><dt>Needs</dt><dd>Android 7.0 or later</dd></div>
-            <div><dt>Install</dt><dd><p>Most TVs and boxes: <code>io.github.betterstremio.origin_3.0.14_<wbr>android-arm64.apk</code> (7.3 MB).</p><p>Fire TV sticks and older boxes: <code>io.github.betterstremio.origin_3.0.14_<wbr>android-armv7.apk</code> (7.0 MB).</p><p>The Downloader app can fetch the file.</p></dd></div>
+            <div><dt>Install</dt><dd><p>Most TVs and boxes: <code>io.github.betterstremio.origin_3.2.0_<wbr>android-arm64.apk</code> (7.6 MB).</p><p>Fire TV sticks and older boxes: <code>io.github.betterstremio.origin_3.2.0_<wbr>android-armv7.apk</code> (7.2 MB).</p><p>The Downloader app can fetch the file.</p></dd></div>
           </dl>
           <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a>
           <a class="quiet" href="#get">All install details</a>
@@ -108,7 +112,7 @@
           <p class="panel__name">Windows</p>
           <dl>
             <div><dt>Needs</dt><dd>Windows 10 or 11, 64-bit</dd></div>
-            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.0.14_<wbr>windows_setup.exe</code> (45.0 MB, no admin prompt) or <code>io.github.betterstremio.origin_3.0.14_<wbr>windows_portable.zip</code> (59.8 MB).</p><p>The files are not code-signed, so SmartScreen says unknown publisher: choose More info, then Run anyway.</p></dd></div>
+            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.2.0_<wbr>windows_setup.exe</code> (42.9 MB, no admin prompt) or <code>io.github.betterstremio.origin_3.2.0_<wbr>windows_portable.zip</code> (57.1 MB).</p><p>The files are not code-signed, so SmartScreen says unknown publisher: choose More info, then Run anyway.</p></dd></div>
           </dl>
           <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a>
           <a class="quiet" href="#get">All install details</a>
@@ -116,26 +120,44 @@
         <div class="panel" data-device="mac">
           <p class="panel__name">Mac, beta</p>
           <dl>
-            <div><dt>Needs</dt><dd>Apple Silicon (M1 or newer), macOS 11 or later</dd></div>
-            <div><dt>Install</dt><dd><p>Open <code>io.github.betterstremio.origin_3.0.9_<wbr>macos-arm64.dmg</code> (19.5 MB) and drag Origin to Applications.</p><p>Apple has not signed the app. Before you open it the first time, run <code>xattr -dr com.apple.quarantine /<wbr>Applications/<wbr>Origin.app</code> in Terminal, and again after each update. Without it, macOS may keep Origin from opening.</p></dd></div>
+            <div><dt>Needs</dt><dd>Apple Silicon (M1 or newer) or an Intel chip, macOS 11 or later</dd></div>
+            <div><dt>Install</dt><dd><p>Apple Silicon: <code>io.github.betterstremio.origin_3.2.0_<wbr>macos-arm64.dmg</code> (19.0 MB).</p><p>Intel: <code>io.github.betterstremio.origin_3.2.0_<wbr>macos-intel.dmg</code> (19.4 MB).</p><p>Open it and drag Origin to Applications. Apple has not signed the app. Before you open it the first time, run <code>xattr -dr com.apple.quarantine /<wbr>Applications/<wbr>Origin.app</code> in Terminal. Without it, macOS may keep Origin from opening. Updates from Settings → About don’t need it again.</p></dd></div>
           </dl>
-          <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/tag/v3.0.9">Get it on GitHub</a>
+          <div class="panel__actions"><a class="btn btn--primary" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a><a class="quiet" href="mac/">Read the Mac guide</a></div>
           <a class="quiet" href="#get">All install details</a>
         </div>
         <div class="panel" data-device="phone">
           <p class="panel__name">Android phones and tablets, beta</p>
           <dl>
             <div><dt>Needs</dt><dd>Android 7.0 or later</dd></div>
-            <div><dt>File</dt><dd><code>io.github.betterstremio.origin_3.0.14_<wbr>android-phone-beta.apk</code> (11.9 MB). It is a beta.</dd></div>
+            <div><dt>File</dt><dd><code>io.github.betterstremio.origin_3.2.0_<wbr>android-phone-beta.apk</code> (12.2 MB). It is a beta.</dd></div>
           </dl>
           <a class="btn btn--primary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a>
+          <a class="quiet" href="#get">All install details</a>
+        </div>
+        <div class="panel" data-device="iphone">
+          <p class="panel__name">iPhone and iPad, sideloaded</p>
+          <dl>
+            <div><dt>Needs</dt><dd>iOS or iPadOS 15 or later</dd></div>
+            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.2.0_<wbr>ios.ipa</code> (14.8 MB), installed with AltStore, SideStore or Sideloadly, which sign it with your Apple ID. It is not on the App Store.</p><p>With a free Apple ID, refresh it every 7 days.</p></dd></div>
+          </dl>
+          <div class="panel__actions"><a class="btn btn--primary" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a><a class="quiet" href="iphone/">Read the iPhone guide</a></div>
+          <a class="quiet" href="#get">All install details</a>
+        </div>
+        <div class="panel" data-device="appletv">
+          <p class="panel__name">Apple TV, sideloaded</p>
+          <dl>
+            <div><dt>Needs</dt><dd>tvOS 15 or later</dd></div>
+            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.2.0_<wbr>tvos.ipa</code> (18.6 MB), installed from a computer with Sideloadly, which signs it with your Apple ID. An Apple TV 4K needs a Mac.</p><p>With a free Apple ID, install it again every 7 days.</p></dd></div>
+          </dl>
+          <div class="panel__actions"><a class="btn btn--primary" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a><a class="quiet" href="appletv/">Read the Apple TV guide</a></div>
           <a class="quiet" href="#get">All install details</a>
         </div>
         <div class="panel" data-device="samsung">
           <p class="panel__name">Samsung TVs, preview</p>
           <dl>
             <div><dt>Needs</dt><dd>Tizen 4 or later</dd></div>
-            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.0.14_<wbr>tizen-beta.tpk</code> (7.5 MB), installed with Apps2Samsung in Developer Mode. It has not yet been run on a Samsung TV.</p></dd></div>
+            <div><dt>Install</dt><dd><p><code>io.github.betterstremio.origin_3.2.0_<wbr>tizen-beta.tpk</code> (8.2 MB), installed with Apps2Samsung in Developer Mode. It has not yet been run on a Samsung TV.</p></dd></div>
           </dl>
           <div class="panel__actions"><a class="btn btn--primary" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a><a class="quiet" href="https://github.com/betterstremio/origin/blob/main/docs/tizen.md">Read the Samsung guide</a></div>
           <a class="quiet" href="#get">All install details</a>
@@ -155,7 +177,7 @@
         <li><strong><span class="visually-hidden">150 MB</span><span aria-hidden="true" data-count-from="300">150 MB</span></strong><span>Peak memory in our 3.0.0 poster test on an LG C1, down from about 300 MB. Posters stay compressed in memory.</span></li>
         <li><strong>5.5 MB</strong><span>LG webOS package</span></li>
       </ul>
-      <p class="runs"><span class="visually-hidden">Runs on: </span>LG webOS<i></i>Android TV<i></i>Google TV<i></i>Fire TV<i></i>Android phones<i></i>Windows<i></i>Mac (beta)<i></i>Samsung TV (preview)</p>
+      <p class="runs"><span class="visually-hidden">Runs on: </span>LG webOS<i></i>Android TV<i></i>Google TV<i></i>Fire TV<i></i>Android phones<i></i>Windows<i></i>Mac (beta)<i></i>iPhone and iPad<i></i>Apple TV<i></i>Samsung TV (preview)</p>
     </div>
   </section>
 
@@ -163,7 +185,7 @@
     <div class="wrap">
       <div class="head">
         <h2 id="tour-h">The tabs in the app</h2>
-        <p>Home, Shows, Movies, Anime, Catalogue and My List. Shows and Movies can use For You: about 36 rows built from what you watch, which needs your own free TMDB key.</p>
+        <p>Home, Shows, Movies, Anime, Catalogue and My List. Shows and Movies can use For You: about 36 rows built from what you watch, which needs a free TMDB key: your own, or your Nuvio account’s.</p>
       </div>
       <div class="tabs" id="tabs" role="tablist" aria-label="Tabs in the app">
         <button type="button" role="tab" id="tab-shows" aria-controls="tp-shows" aria-selected="true"><span>Shows</span></button>
@@ -256,7 +278,7 @@
   <section class="section band" id="get" aria-labelledby="get-h">
     <div class="wrap">
       <div class="head" id="download">
-        <h2 id="get-h">Download Origin 3.0.14</h2>
+        <h2 id="get-h">Download Origin 3.2.0</h2>
         <p>Every file is on the latest GitHub release.</p>
       </div>
       <div class="sched-head" aria-hidden="true"><span>Platform</span><span>Needs</span><span>Files</span><span>Install</span><span></span></div>
@@ -264,42 +286,56 @@
         <li class="row">
           <div class="row__name"><img src="assets/icons/lg.svg" alt="" width="40" height="19" loading="lazy"><h3>LG webOS</h3></div>
           <div><span class="lbl">Needs</span>webOS 3 or later</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.14_<wbr>arm.ipk</code> (5.6 MB)</div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.2.0_<wbr>arm.ipk</code> (5.7 MB)</div>
           <div><span class="lbl">Install</span>Easiest: in the Homebrew Channel’s Settings add <code>https:/<wbr>/<wbr>betterstremio.github.io/<wbr>webos/<wbr>apps.json</code>, then install Origin from its list. Or, in Developer Mode, install the .ipk.</div>
           <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
         </li>
         <li class="row">
           <div class="row__name"><img src="assets/icons/android.svg" alt="" width="40" height="40" loading="lazy"><h3>Android TV, Google TV and Fire TV</h3></div>
           <div><span class="lbl">Needs</span>Android 7.0 or later</div>
-          <div><span class="lbl">Files</span>Most TVs and boxes: <code>io.github.betterstremio.origin_3.0.14_<wbr>android-arm64.apk</code> (7.3 MB).<br>Fire TV sticks and older boxes: <code>io.github.betterstremio.origin_3.0.14_<wbr>android-armv7.apk</code> (7.0 MB).</div>
+          <div><span class="lbl">Files</span>Most TVs and boxes: <code>io.github.betterstremio.origin_3.2.0_<wbr>android-arm64.apk</code> (7.6 MB).<br>Fire TV sticks and older boxes: <code>io.github.betterstremio.origin_3.2.0_<wbr>android-armv7.apk</code> (7.2 MB).</div>
           <div><span class="lbl">Install</span>The Downloader app can fetch the file.</div>
           <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
         </li>
         <li class="row" id="download-more">
           <div class="row__name"><img src="assets/icons/android.svg" alt="" width="40" height="40" loading="lazy"><h3>Android phones and tablets, beta</h3></div>
           <div><span class="lbl">Needs</span>Android 7.0 or later</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.14_<wbr>android-phone-beta.apk</code> (11.9 MB). It is a beta.</div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.2.0_<wbr>android-phone-beta.apk</code> (12.2 MB). It is a beta.</div>
           <div aria-hidden="true"></div>
           <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
         </li>
         <li class="row">
           <div class="row__name"><img src="assets/icons/windows.svg" alt="" width="40" height="40" loading="lazy"><h3>Windows</h3></div>
           <div><span class="lbl">Needs</span>Windows 10 or 11, 64-bit</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.14_<wbr>windows_setup.exe</code> (45.0 MB, no admin prompt)<br><code>io.github.betterstremio.origin_3.0.14_<wbr>windows_portable.zip</code> (59.8 MB)</div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.2.0_<wbr>windows_setup.exe</code> (42.9 MB, no admin prompt)<br><code>io.github.betterstremio.origin_3.2.0_<wbr>windows_portable.zip</code> (57.1 MB)</div>
           <div><span class="lbl">Install</span>The files are not code-signed, so SmartScreen says unknown publisher: choose More info, then Run anyway. Each file is scanned with Microsoft Defender.</div>
           <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
         </li>
         <li class="row">
           <div class="row__name"><img src="assets/icons/mac.svg" alt="" width="40" height="40" loading="lazy"><h3>Mac, beta</h3></div>
-          <div><span class="lbl">Needs</span>Apple Silicon (M1 or newer), macOS 11 or later</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.9_<wbr>macos-arm64.dmg</code> (19.5 MB)</div>
+          <div><span class="lbl">Needs</span>Apple Silicon (M1 or newer) or an Intel chip, macOS 11 or later</div>
+          <div><span class="lbl">Files</span>Apple Silicon: <code>io.github.betterstremio.origin_3.2.0_<wbr>macos-arm64.dmg</code> (19.0 MB)<br>Intel: <code>io.github.betterstremio.origin_3.2.0_<wbr>macos-intel.dmg</code> (19.4 MB)</div>
           <div><span class="lbl">Install</span>Drag Origin to Applications. Apple has not signed the app: before the first open, run <code>xattr -dr com.apple.quarantine /<wbr>Applications/<wbr>Origin.app</code> in Terminal. The keyboard works as the remote.</div>
-          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/tag/v3.0.9">Get it on GitHub</a></div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
+        </li>
+        <li class="row">
+          <div class="row__name"><img src="assets/icons/phone.svg" alt="" width="40" height="40" loading="lazy"><h3>iPhone and iPad, sideloaded</h3></div>
+          <div><span class="lbl">Needs</span>iOS or iPadOS 15 or later</div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.2.0_<wbr>ios.ipa</code> (14.8 MB)</div>
+          <div><span class="lbl">Install</span>Not on the App Store: install it with AltStore, SideStore or Sideloadly, which sign it with your Apple ID. With a free Apple ID, refresh it every 7 days. <a class="quiet" href="iphone/">Read the iPhone guide</a></div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
+        </li>
+        <li class="row">
+          <div class="row__name"><img src="assets/icons/tv.svg" alt="" width="40" height="40" loading="lazy"><h3>Apple TV, sideloaded</h3></div>
+          <div><span class="lbl">Needs</span>tvOS 15 or later</div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.2.0_<wbr>tvos.ipa</code> (18.6 MB)</div>
+          <div><span class="lbl">Install</span>Not on the App Store: install it from a computer with Sideloadly, which signs it with your Apple ID. An Apple TV 4K needs a Mac. With a free Apple ID, install it again every 7 days. <a class="quiet" href="appletv/">Read the Apple TV guide</a></div>
+          <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
         </li>
         <li class="row">
           <div class="row__name"><img class="mark--samsung" src="assets/icons/samsung.svg" alt="" width="72" height="11" loading="lazy"><h3>Samsung TVs, preview</h3></div>
           <div><span class="lbl">Needs</span>Tizen 4 or later</div>
-          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.0.14_<wbr>tizen-beta.tpk</code> (7.5 MB)</div>
+          <div><span class="lbl">Files</span><code>io.github.betterstremio.origin_3.2.0_<wbr>tizen-beta.tpk</code> (8.2 MB)</div>
           <div><span class="lbl">Install</span>Installed with Apps2Samsung in Developer Mode. It has not yet been run on a Samsung TV. It builds on Stremio Origin’s Samsung port, which works best on TVs from about 2018 to 2020. <a class="quiet" href="https://github.com/betterstremio/origin/blob/main/docs/tizen.md">Read the Samsung guide</a></div>
           <div class="row__btn"><a class="btn btn--secondary btn--block" href="https://github.com/betterstremio/origin/releases/latest">Get it on GitHub</a></div>
         </li>
@@ -327,7 +363,7 @@
 <footer class="footer">
   <div class="wrap">
     <div class="footer__call">
-      <h2>Get Origin 3.0.14</h2>
+      <h2>Get Origin 3.2.0</h2>
       <a class="btn btn--primary" href="#pick">Download the app</a>
     </div>
     <p class="bigmark" aria-hidden="true"><img src="assets/wordmark.svg" width="2586" height="1002" alt=""></p>
@@ -335,7 +371,7 @@
       <div class="legal__text">
         <p>Stremio™ and Nuvio are the names of their owners. Origin is independent and unofficial, and is not affiliated with, endorsed by or sponsored by Stremio or Nuvio. The names only describe compatibility.</p>
         <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
-        <p>LG, Samsung, Android, Apple and Mac names and logos are trademarks of their owners.</p>
+        <p>LG, Samsung, Android, Apple, Mac, iPhone, iPad and Apple TV names and logos are trademarks of their owners.</p>
         <p>Onest typeface, SIL Open Font License 1.1.</p>
       </div>
       <div class="legal__links"><h3>Project</h3><ul><li><a href="https://github.com/betterstremio/origin">Source</a></li><li><a href="https://github.com/betterstremio/origin/issues">Issues</a></li><li><a href="https://ko-fi.com/blueee123">Support</a></li></ul></div>
