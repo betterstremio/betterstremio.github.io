@@ -1,10 +1,10 @@
 {
   "id": "io.github.betterstremio.origin",
-  "version": "3.3.1",
+  "version": "3.3.2",
   "title": "Origin",
-  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.1/io.github.betterstremio.origin_3.3.1_tvos.ipa",
+  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.2/io.github.betterstremio.origin_3.3.2_tvos.ipa",
   "ipkHash": {
-    "sha256": "2216eb8741a5dda2ab44751d17d7d0847d5b8afd4674486ec4bddd7a43e43c0a"
+    "sha256": "82baf85e7932c58f87e2b0a022698f80d58c7ffc5a00eb0516efd36fa1246b4a"
   },
-  "releaseNotes": "On LG webOS, Origin now checks the drawing area before each frame and restores it if it has changed. This addresses a possible cause of Home, the playback controls, and subtitles shrinking into the lower-left corner. The fix still needs a retest on the LG G1. Thanks to @nesgarbo for the change in #166.\n\n[Downloads by device](https://github.com/betterstremio/origin/blob/main/docs/compatibility.md) · [Full changelog](https://github.com/betterstremio/origin/compare/v3.3.0...v3.3.1)\n"
+  "releaseNotes": "## What's Changed\n* Share logs: sealed to every person listed in logkeys.inc, so several trusted people can read them by @nesgarbo in https://github.com/betterstremio/origin/pull/326\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.1...v3.3.2\n"
 }

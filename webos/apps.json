@@ -15,18 +15,18 @@
       "shortDescription": "Stremio and Nuvio accounts on your LG TV: artwork, trailers, the best stream in one press, subtitles, torrents. Unofficial.",
       "manifest": {
         "id": "io.github.betterstremio.origin",
-        "version": "3.3.1",
+        "version": "3.3.2",
         "type": "native",
         "title": "Origin",
         "appDescription": "Stremio and Nuvio accounts on your LG TV: artwork, trailers, the best stream in one press, subtitles, torrents. Unofficial.",
         "iconUri": "https://betterstremio.github.io/webos/icon.png",
         "sourceUrl": "https://github.com/betterstremio/origin",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.1/io.github.betterstremio.origin_3.3.1_arm.ipk",
+        "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.2/io.github.betterstremio.origin_3.3.2_arm.ipk",
         "ipkHash": {
-          "sha256": "16807c2b2e2eb598de9c94631eac46375bcbbd2996cfe995a3eb88cec931e880"
+          "sha256": "4e77c4c0e7372514878c8acc718912bf157799507a23ec60b2f58fcfd2ede5a5"
         },
-        "releaseNotes": "On LG webOS, Origin now checks the drawing area before each frame and restores it if it has changed. This addresses a possible cause of Home, the playback controls, and subtitles shrinking into the lower-left corner. The fix still needs a retest on the LG G1. Thanks to @nesgarbo for the change in #166.\n\n[Downloads by device](https://github.com/betterstremio/origin/blob/main/docs/compatibility.md) · [Full changelog](https://github.com/betterstremio/origin/compare/v3.3.0...v3.3.1)\n"
+        "releaseNotes": "## What's Changed\n* Share logs: sealed to every person listed in logkeys.inc, so several trusted people can read them by @nesgarbo in https://github.com/betterstremio/origin/pull/326\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.1...v3.3.2\n"
       }
     }
   ]
