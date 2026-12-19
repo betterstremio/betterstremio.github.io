@@ -1,15 +1,15 @@
 {
   "id": "tv.stremioorigin.app",
-  "version": "3.3.7",
+  "version": "3.3.8",
   "type": "native",
   "title": "Origin",
   "appDescription": "Stremio and Nuvio accounts on your LG TV: artwork, trailers, the best stream in one press, subtitles, torrents. Unofficial.",
   "iconUri": "https://betterstremio.github.io/webos/icon.png",
   "sourceUrl": "https://github.com/betterstremio/origin",
   "rootRequired": false,
-  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.7/io.github.betterstremio.origin_3.3.7_arm.ipk",
+  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.8/io.github.betterstremio.origin_3.3.8_arm.ipk",
   "ipkHash": {
-    "sha256": "8f3541b89fbb5ade238f30affbdac77d8541829337c63abf1288d0bb816ff2c7"
+    "sha256": "c208b8f7f168a278fa459c3dfd705c699e82c3b334f8d08f35c3fc8f72c3d0a3"
   },
-  "releaseNotes": "## What's Changed\n* Android: decode Dolby here when passing it to the TV stops the clock (#373) by @betterstremio in https://github.com/betterstremio/origin/pull/393\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.6...v3.3.7\n"
+  "releaseNotes": "## What's Changed\n* Series page: the watched checkmarks refresh when the player closes (#368) by @nesgarbo in https://github.com/betterstremio/origin/pull/382\n* Player: a paused film's controls and dim clear off the picture after a few idle seconds (#363) by @nesgarbo in https://github.com/betterstremio/origin/pull/389\n* Player: on webOS an audio track picked in the menu plays that track when the TV lists the file's default track first (#365) by @nesgarbo in https://github.com/betterstremio/origin/pull/383\n* Tests: the Nuvio store test runs under AddressSanitizer on macOS again by @nesgarbo in https://github.com/betterstremio/origin/pull/359\n* Sources: keep \"Best for this TV\" above the list when Preserve addon order is on (#367) by @nesgarbo in https://github.com/betterstremio/origin/pull/381\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.7...v3.3.8\n"
 }
