@@ -1,10 +1,10 @@
 {
   "id": "io.github.betterstremio.origin",
-  "version": "3.3.5",
+  "version": "3.3.6",
   "title": "Origin",
-  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.5/io.github.betterstremio.origin_3.3.5_android-arm64.apk",
+  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.6/io.github.betterstremio.origin_3.3.6_android-arm64.apk",
   "ipkHash": {
-    "sha256": "11679244d411c7988d230b7a8b6e5aa0d0fdf3d8bfd91cfb00bd1e1afaf11b69"
+    "sha256": "e43aa1a210390b615e095f92b5ee2ff74542d028a4906ec277abc380983a9bd1"
   },
-  "releaseNotes": "## What's Changed\n* Release: a mac_runner switch picks Intel or arm64 Macs for the DMGs and IPAs by @betterstremio in https://github.com/betterstremio/origin/pull/362\n* P2P: stop refetching freed pieces; speed cap only with a full buffer (#373) by @betterstremio in https://github.com/betterstremio/origin/pull/374\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.4...v3.3.5\n"
+  "releaseNotes": "## What's Changed\n* Release: push the website's files in the release run itself by @betterstremio in https://github.com/betterstremio/origin/pull/375\n* Android: Media3 back to 1.5.0, and log the player's stalls (#373) by @betterstremio in https://github.com/betterstremio/origin/pull/379\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.5...v3.3.6\n"
 }
