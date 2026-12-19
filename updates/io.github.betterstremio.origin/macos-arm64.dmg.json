@@ -1,10 +1,10 @@
 {
   "id": "io.github.betterstremio.origin",
-  "version": "3.3.6",
+  "version": "3.3.7",
   "title": "Origin",
-  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.6/io.github.betterstremio.origin_3.3.6_macos-arm64.dmg",
+  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.7/io.github.betterstremio.origin_3.3.7_macos-arm64.dmg",
   "ipkHash": {
-    "sha256": "d8e46cde39ba0dda715a359897fcacbf3399120b88db062f869295695c7ff8ec"
+    "sha256": "4d471683b2d811bab51e68ffebcc4b761c77be19780bcb1a1d508a71956600df"
   },
-  "releaseNotes": "## What's Changed\n* Release: push the website's files in the release run itself by @betterstremio in https://github.com/betterstremio/origin/pull/375\n* Android: Media3 back to 1.5.0, and log the player's stalls (#373) by @betterstremio in https://github.com/betterstremio/origin/pull/379\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.5...v3.3.6\n"
+  "releaseNotes": "## What's Changed\n* Android: decode Dolby here when passing it to the TV stops the clock (#373) by @betterstremio in https://github.com/betterstremio/origin/pull/393\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.6...v3.3.7\n"
 }
