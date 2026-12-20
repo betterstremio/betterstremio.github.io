@@ -1,10 +1,10 @@
 {
   "id": "io.github.betterstremio.origin",
-  "version": "3.3.8",
+  "version": "3.3.9",
   "title": "Origin",
-  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.8/io.github.betterstremio.origin_3.3.8_android-arm64.apk",
+  "ipkUrl": "https://github.com/betterstremio/origin/releases/download/v3.3.9/io.github.betterstremio.origin_3.3.9_android-arm64.apk",
   "ipkHash": {
-    "sha256": "d8f50c3d45b1ade46258c944451bb9e09f3e60b62cb3ee008519a50c1e9c9aa0"
+    "sha256": "2d7795efbfa68178c6a45da9959225e4eae08920f3344fc5852ee4977ed7b92e"
   },
-  "releaseNotes": "## What's Changed\n* Series page: the watched checkmarks refresh when the player closes (#368) by @nesgarbo in https://github.com/betterstremio/origin/pull/382\n* Player: a paused film's controls and dim clear off the picture after a few idle seconds (#363) by @nesgarbo in https://github.com/betterstremio/origin/pull/389\n* Player: on webOS an audio track picked in the menu plays that track when the TV lists the file's default track first (#365) by @nesgarbo in https://github.com/betterstremio/origin/pull/383\n* Tests: the Nuvio store test runs under AddressSanitizer on macOS again by @nesgarbo in https://github.com/betterstremio/origin/pull/359\n* Sources: keep \"Best for this TV\" above the list when Preserve addon order is on (#367) by @nesgarbo in https://github.com/betterstremio/origin/pull/381\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.7...v3.3.8\n"
+  "releaseNotes": "## What's Changed\n* Android: decode Dolby with the app's own FFmpeg decoder when the TV has none (#373) by @betterstremio in https://github.com/betterstremio/origin/pull/478\n\n\n**Full Changelog**: https://github.com/betterstremio/origin/compare/v3.3.8...v3.3.9\n"
 }
