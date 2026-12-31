@@ -98,3 +98,30 @@
   margin-top: 24px;
   padding-top: 8px;
 }
+
+.tv-guide__shot {
+  width: 100%;
+  height: auto;
+  margin-top: 16px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.tv-guide__list {
+  margin: 14px 0 0;
+  padding-left: 1.2em;
+  color: var(--muted);
+  list-style: disc;
+}
+
+.tv-guide__list li + li {
+  margin-top: 6px;
+}
+
+.tv-guide__questions h3 {
+  margin-top: 16px;
+}
+
+.tv-guide__questions h3 + p {
+  margin-top: 4px;
+}
